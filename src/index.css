@@ -1,0 +1,108 @@
+@import "tailwindcss";
+@import "@heroui/styles";
+
+@layer theme {
+  :root {
+    --radius: 0.75rem;
+    --accent: oklch(0.556 0.137 40.4);
+    --accent-foreground: oklch(0.985 0.01 85);
+  }
+
+  :root,
+  .light,
+  [data-theme="light"] {
+    --background: oklch(0.958 0.013 85);
+    --foreground: oklch(0.25 0.018 50);
+    --surface: oklch(0.989 0.007 85);
+    --surface-foreground: oklch(0.25 0.018 50);
+    --surface-secondary: oklch(0.945 0.014 82);
+    --surface-secondary-foreground: oklch(0.25 0.018 50);
+    --surface-tertiary: oklch(0.922 0.017 80);
+    --surface-tertiary-foreground: oklch(0.25 0.018 50);
+    --overlay: oklch(0.995 0.004 85);
+    --overlay-foreground: oklch(0.25 0.018 50);
+    --muted: oklch(0.522 0.02 62);
+    --default: oklch(0.932 0.013 80);
+    --default-foreground: oklch(0.25 0.018 50);
+    --field-background: oklch(0.995 0.004 85);
+    --field-foreground: oklch(0.25 0.018 50);
+    --segment: oklch(0.995 0.004 85);
+    --segment-foreground: oklch(0.25 0.018 50);
+    --border: oklch(0.892 0.016 78);
+    --separator: oklch(0.918 0.013 80);
+  }
+
+  .dark,
+  [data-theme="dark"] {
+    --background: oklch(0.185 0.012 55);
+    --foreground: oklch(0.955 0.008 80);
+    --surface: oklch(0.225 0.014 55);
+    --surface-foreground: oklch(0.955 0.008 80);
+    --surface-secondary: oklch(0.258 0.015 55);
+    --surface-secondary-foreground: oklch(0.955 0.008 80);
+    --surface-tertiary: oklch(0.29 0.016 55);
+    --surface-tertiary-foreground: oklch(0.955 0.008 80);
+    --overlay: oklch(0.245 0.014 55);
+    --overlay-foreground: oklch(0.955 0.008 80);
+    --muted: oklch(0.72 0.015 70);
+    --default: oklch(0.29 0.012 55);
+    --default-foreground: oklch(0.955 0.008 80);
+    --field-background: oklch(0.255 0.014 55);
+    --field-foreground: oklch(0.955 0.008 80);
+    --segment: oklch(0.28 0.014 55);
+    --segment-foreground: oklch(0.955 0.008 80);
+    --accent: oklch(0.68 0.125 42);
+    --accent-foreground: oklch(0.17 0.01 50);
+    --border: oklch(0.315 0.013 55);
+    --separator: oklch(0.275 0.012 55);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+}
+
+body {
+  margin: 0;
+  font-family:
+    "Inter", "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei", system-ui, -apple-system,
+    sans-serif;
+  font-size: 15.5px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  background-color: var(--background);
+  background-image:
+    radial-gradient(
+      1100px 560px at 88% -12%,
+      color-mix(in oklab, var(--accent) 10%, transparent) 0%,
+      transparent 62%
+    ),
+    radial-gradient(
+      900px 520px at -8% 6%,
+      color-mix(in oklab, var(--warning) 8%, transparent) 0%,
+      transparent 58%
+    );
+  background-attachment: fixed;
+  color: var(--foreground);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@layer utilities {
+  .price-less {
+    color: color-mix(in oklab, var(--success) 62%, var(--foreground));
+  }
+
+  .price-more {
+    color: color-mix(in oklab, var(--danger) 62%, var(--foreground));
+  }
+
+  .price-same {
+    color: color-mix(in oklab, var(--muted) 82%, var(--foreground));
+  }
+}
