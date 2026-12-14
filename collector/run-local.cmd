@@ -18,6 +18,15 @@ rem Point these at your proxy if Google Play needs one.
 if not defined HTTP_PROXY set "HTTP_PROXY=http://127.0.0.1:7897"
 if not defined HTTPS_PROXY set "HTTPS_PROXY=%HTTP_PROXY%"
 
+rem Python interpreter: override with PYTHON if needed.
+if not defined PYTHON (
+  if exist "%USERPROFILE%\.local\bin\python3.exe" (
+    set "PYTHON=%USERPROFILE%\.local\bin\python3.exe"
+  ) else (
+    set "PYTHON=python"
+  )
+)
+
 set "PATH=%PATH%;%SystemRoot%\System32\OpenSSH"
 set "PYTHONIOENCODING=utf-8"
 
@@ -30,7 +39,7 @@ for %%A in ("%ASSETS%\prices.json.dl") do set "SZ=%%~zA"
 if defined SZ if %SZ% GEQ 100 move /Y "%ASSETS%\prices.json.dl" "%ASSETS%\prices.json" >nul
 del /q "%ASSETS%\prices.json.dl" 2>nul
 
-python "%COLLECTOR_DIR%collect.py" --site-dir "%STATE%" >>"%LOG%" 2>&1
+"%PYTHON%" "%COLLECTOR_DIR%collect.py" --site-dir "%STATE%" >>"%LOG%" 2>&1
 if errorlevel 1 (
   echo [%date% %time%] collector failed>>"%LOG%"
   exit /b 1
