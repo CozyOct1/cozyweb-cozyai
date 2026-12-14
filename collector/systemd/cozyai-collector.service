@@ -1,0 +1,9 @@
+[Unit]
+Description=CozyAi price collector (App Store + FX)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /opt/cozyai/collector/collect.py --site-dir /opt/homelab/data/caddy/site/cozyai --skip-play
+Nice=10

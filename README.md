@@ -30,5 +30,6 @@ npm run build
 - `public/vendors`：各 AI 产品图标
 - `public/flags`：国家/地区旗帜
 - `scripts/make-logo.cjs`：从源图生成透明 Logo 与站点图标（需 `sharp`）
+- `collector/`：价格采集器（App Store / Google Play + 汇率），详见 `collector/README.md`
 
-价格数据由独立的 Python 采集器每日更新（App Store + Google Play），不包含在此仓库。
+价格数据由 `collector/` 下的 Python 采集器每日更新。

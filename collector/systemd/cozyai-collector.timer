@@ -1,0 +1,11 @@
+[Unit]
+Description=Daily CozyAi price collector
+
+[Timer]
+OnCalendar=*-*-* 04:17:00 UTC
+RandomizedDelaySec=900
+Persistent=true
+Unit=cozyai-collector.service
+
+[Install]
+WantedBy=timers.target
