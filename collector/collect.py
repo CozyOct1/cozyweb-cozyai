@@ -17,6 +17,7 @@ import re
 import sys
 import time
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 
 UA = (
@@ -299,6 +300,8 @@ PLAY_RANGE_RE = re.compile(
     r'"([^"<>]{1,40}?)\s*-\s*([^"<>]{1,40}?)\s*(?:per item|if billed through Play)"'
 )
 MAX_CHANGES = 30
+JOBS = 16
+
 
 
 def http_get(url, headers=None, timeout=30):
@@ -348,6 +351,28 @@ def pick_addon(addons, plan):
             if clean_text(item.get("name", "")) == name:
                 return item
     return None
+
+
+def fetch_many(items, fn, jobs):
+    """Run fn(item) for every item, at most `jobs` at a time, keeping input order."""
+    if jobs <= 1 or len(items) <= 1:
+        out = []
+        for item in items:
+            try:
+                out.append((item, True, fn(item)))
+            except Exception as exc:  # noqa: BLE001
+                out.append((item, False, exc))
+        return out
+    results = [None] * len(items)
+    with ThreadPoolExecutor(max_workers=jobs) as pool:
+        futures = {pool.submit(fn, item): idx for idx, item in enumerate(items)}
+        for fut in as_completed(futures):
+            idx = futures[fut]
+            try:
+                results[idx] = (items[idx], True, fut.result())
+            except Exception as exc:  # noqa: BLE001
+                results[idx] = (items[idx], False, exc)
+    return results
 
 
 def fetch_apple_product_region(product, region, retries=2):
@@ -435,33 +460,33 @@ def build_product_appstore(product, rates, previous_rows, regions):
     prev = {r["code"]: r for r in (previous_rows or [])}
     rows, failed = [], []
     snapshot = datetime.now(timezone.utc).strftime("%m-%d")
-    for region in regions:
+    results = fetch_many(regions, lambda region: fetch_apple_product_region(product, region), JOBS)
+    for region, ok, value in results:
         code, name, currency, _, _, tax, risk = region
-        try:
-            plans = fetch_apple_product_region(product, region)
-            prices = {}
-            for plan in product["plans"]:
-                key = plan["key"]
-                prices[key] = {
-                    "cny": to_cny(plans[key]["amount"], currency, rates),
-                    "local": plans[key]["local"],
-                }
-            rows.append(
-                {
-                    "code": code,
-                    "name": name,
-                    "prices": prices,
-                    "delta": 0,
-                    "tax": tax,
-                    "risk": risk,
-                    "snapshot": snapshot,
-                }
-            )
-        except Exception as exc:  # noqa: BLE001
+        if not ok:
             failed.append(code)
             if code in prev:
                 rows.append(prev[code])
-                print(f"[warn] {product['slug']} App Store {code} failed ({exc}); keeping previous", file=sys.stderr)
+                print(f"[warn] {product['slug']} App Store {code} failed ({value}); keeping previous", file=sys.stderr)
+            continue
+        prices = {}
+        for plan in product["plans"]:
+            key = plan["key"]
+            prices[key] = {
+                "cny": to_cny(value[key]["amount"], currency, rates),
+                "local": value[key]["local"],
+            }
+        rows.append(
+            {
+                "code": code,
+                "name": name,
+                "prices": prices,
+                "delta": 0,
+                "tax": tax,
+                "risk": risk,
+                "snapshot": snapshot,
+            }
+        )
     if not rows:
         raise RuntimeError("all App Store regions failed")
     first = product["plans"][0]["key"]
@@ -474,27 +499,27 @@ def build_product_appstore(product, rates, previous_rows, regions):
 def build_product_play(product, rates, previous_rows, regions):
     prev = {r["code"]: r for r in (previous_rows or [])}
     rows, failed = [], []
-    for region in regions:
+    results = fetch_many(regions, lambda region: fetch_play_product_region(product, region), JOBS)
+    for region, ok, value in results:
         code, name, gl, currency, tax, risk = region
-        try:
-            got = fetch_play_product_region(product, region)
-            rows.append(
-                {
-                    "code": code,
-                    "name": name,
-                    "min": to_cny(got["min"], currency, rates),
-                    "max": to_cny(got["max"], currency, rates),
-                    "local": got["local"],
-                    "delta": 0,
-                    "tax": tax,
-                    "risk": risk,
-                }
-            )
-        except Exception as exc:  # noqa: BLE001
+        if not ok:
             failed.append(code)
             if code in prev:
                 rows.append(prev[code])
-                print(f"[warn] {product['slug']} Play {code} failed ({exc}); keeping previous", file=sys.stderr)
+                print(f"[warn] {product['slug']} Play {code} failed ({value}); keeping previous", file=sys.stderr)
+            continue
+        rows.append(
+            {
+                "code": code,
+                "name": name,
+                "min": to_cny(value["min"], currency, rates),
+                "max": to_cny(value["max"], currency, rates),
+                "local": value["local"],
+                "delta": 0,
+                "tax": tax,
+                "risk": risk,
+            }
+        )
     if not rows:
         raise RuntimeError("all Play regions failed")
     baseline = next((r for r in rows if r["code"] == "US"), rows[0])
@@ -595,7 +620,11 @@ def main():
     parser.add_argument("--products", default="", help="comma-separated product slugs (default: all)")
     parser.add_argument("--regions", default="", help="comma-separated region codes (default: all)")
     parser.add_argument("--dry-run", action="store_true", help="do not write the output file")
+    parser.add_argument("--jobs", type=int, default=16, help="parallel requests (default 16)")
     args = parser.parse_args()
+
+    global JOBS
+    JOBS = max(1, args.jobs)
 
     selected = [p for p in PRODUCTS if not args.products or p["slug"] in args.products.split(",")]
     apple_regions = [r for r in APPLE_REGIONS if not args.regions or r[0] in args.regions.split(",")]

@@ -14,7 +14,7 @@ python collect.py --site-dir path/to/site --skip-play   # 仅 App Store + 汇率
 python collect.py --site-dir path/to/site --products chatgpt,claude --dry-run
 ```
 
-常用参数：`--products`（按 slug 过滤）、`--regions`（按地区代码过滤）、`--dry-run`（不写文件）。
+常用参数：`--products`（按 slug 过滤）、`--regions`（按地区代码过滤）、`--dry-run`（不写文件）、`--jobs`（并发请求数，默认 16）。
 
 ## 运行环境
 
