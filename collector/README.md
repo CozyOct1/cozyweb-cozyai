@@ -27,7 +27,7 @@ sudo systemctl daemon-reload
 sudo systemctl enable --now cozyai-prices-pull.timer
 ```
 
-脚本从 `raw.githubusercontent.com` 下载并校验后覆盖站点目录的 `assets/prices.json`，内容未变化时不做任何事；定时器每小时检查一次。
+脚本通过 GitHub API 下载并校验 payload，仅当远端的 `generatedAt` 比本地新时才覆盖 `assets/prices.json`（避免把本地手动采集的较新数据回退）；定时器每小时检查一次。可用 `PRICES_URL`、`SITE_DIR` 环境变量覆盖默认值。
 
 ## 运行环境
 

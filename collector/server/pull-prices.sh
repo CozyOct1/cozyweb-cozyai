@@ -2,13 +2,13 @@
 # Pull the latest prices.json produced by the GitHub Actions workflow into the site directory.
 set -euo pipefail
 
-URL="${PRICES_URL:-https://raw.githubusercontent.com/CozyOct1/cozyweb-cozyai/main/public/assets/prices.json}"
+URL="${PRICES_URL:-https://api.github.com/repos/CozyOct1/cozyweb-cozyai/contents/public/assets/prices.json?ref=main}"
 TARGET_DIR="${SITE_DIR:-/opt/homelab/data/caddy/site/cozyai/assets}"
 TARGET="${TARGET_DIR}/prices.json"
 TMP="$(mktemp)"
 trap 'rm -f "$TMP"' EXIT
 
-curl -fsSL --max-time 60 "$URL" -o "$TMP"
+curl -fsSL -H "Accept: application/vnd.github.raw" --retry 3 --retry-delay 5 --connect-timeout 15 --max-time 120 "$URL" -o "$TMP"
 
 # Never replace local data with an older snapshot (e.g. from a local collector run).
 decision="$(python3 - "$TMP" "$TARGET" <<'PY'
