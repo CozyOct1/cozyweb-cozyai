@@ -16,6 +16,19 @@ python collect.py --site-dir path/to/site --products chatgpt,claude --dry-run
 
 常用参数：`--products`（按 slug 过滤）、`--regions`（按地区代码过滤）、`--dry-run`（不写文件）、`--jobs`（并发请求数，默认 16）。
 
+## GitHub Actions（推荐）
+
+仓库内置 `.github/workflows/collect.yml`：每天 20:17 UTC 在 GitHub 的海外 runner 上跑全量采集（也可在 Actions 页面手动触发），并把更新后的 `public/assets/prices.json` 提交回仓库。runner 可直连 App Store 与 Google Play，不需要代理。
+
+服务器只需定时拉取仓库里的最新数据：把 `server/pull-prices.sh` 放到 `/opt/cozyai/pull-prices.sh`，`server/cozyai-prices-pull.{service,timer}` 放到 `/etc/systemd/system/`，然后：
+
+```bash
+sudo systemctl daemon-reload
+sudo systemctl enable --now cozyai-prices-pull.timer
+```
+
+脚本从 `raw.githubusercontent.com` 下载并校验后覆盖站点目录的 `assets/prices.json`，内容未变化时不做任何事；定时器每小时检查一次。
+
 ## 运行环境
 
 - **App Store 与汇率**：任何能访问 `apps.apple.com` / `open.er-api.com` 的机器都可以。脚本用 `X-Apple-Store-Front` 头绕过 App Store 的地区跳转。
@@ -54,4 +67,5 @@ sudo systemctl enable --now cozyai-collector.timer
 - `collect.py`：采集与合并逻辑
 - `run-local.cmd`：Windows 全量采集并上传
 - `register-task.ps1`：注册 Windows 计划任务
-- `systemd/`：服务器端定时任务示例
+- `systemd/`：服务器端直接采集的定时任务示例（可选）
+- `server/`：服务器拉取 GitHub 上最新 `prices.json` 的脚本与 systemd 单元

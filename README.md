@@ -32,4 +32,4 @@ npm run build
 - `scripts/make-logo.cjs`：从源图生成透明 Logo 与站点图标（需 `sharp`）
 - `collector/`：价格采集器（App Store / Google Play + 汇率），详见 `collector/README.md`
 
-价格数据由 `collector/` 下的 Python 采集器每日更新。
+价格数据由 GitHub Actions（`.github/workflows/collect.yml`）每日运行 `collector/` 下的 Python 采集器更新并提交回仓库，服务器定时拉取。
