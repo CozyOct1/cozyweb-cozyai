@@ -4,17 +4,17 @@ import {InfoIcon} from "./icons.jsx";
 
 export default function Footer({count, day, rate}) {
   return (
-    <footer className="border-t border-separator">
-      <div className="mx-auto flex w-full max-w-[1180px] items-center gap-2 px-5 py-5 text-[11px] text-muted sm:px-7">
-        <span>© 2026 CozyAi</span>
-        <span className="tabular-nums">
-          · {count} · {day} · ¥{rate.toFixed(2)}/$
+    <footer className="mt-4 border-t border-separator">
+      <div className="mx-auto flex w-full max-w-[1220px] items-center gap-2 px-5 py-6 text-xs text-muted sm:px-8">
+        <span className="font-medium text-foreground">© 2026 CozyAi</span>
+        <span className="font-mono tabular-nums">
+          · {count} 款 · {day} · ¥{rate.toFixed(2)}/$
         </span>
         <Popover>
           <Button
             isIconOnly
             aria-label="数据说明"
-            className="ms-auto"
+            className="ms-auto size-8 min-w-8"
             size="sm"
             variant="ghost"
           >

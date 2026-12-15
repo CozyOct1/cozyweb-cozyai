@@ -147,7 +147,7 @@ export default function App() {
           product={product}
           rate={rate}
         />
-        <Highlights currency={currency} product={product} rate={rate} />
+        <Highlights currency={currency} product={product} rate={rate} tab={tab} />
         <PricingSection
           appDay={appDay}
           currency={currency}

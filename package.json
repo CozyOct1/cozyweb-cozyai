@@ -10,6 +10,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
     "@heroui/react": "^3.2.9",
     "@heroui/styles": "^3.2.9",
     "@tailwindcss/vite": "^4.3.5",

@@ -1,96 +1,137 @@
 @import "tailwindcss";
 @import "@heroui/styles";
 
+@theme {
+  --font-sans:
+    "Archivo Variable", "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei", system-ui,
+    -apple-system, sans-serif;
+  --font-mono:
+    "IBM Plex Mono", ui-monospace, "SFMono-Regular", "Cascadia Mono", Consolas, monospace;
+}
+
 @layer theme {
   :root {
-    --radius: 0.75rem;
-    --accent: oklch(0.556 0.137 40.4);
-    --accent-foreground: oklch(0.985 0.01 85);
+    --radius: 0.625rem;
+    --accent: oklch(0.5 0.19 258);
+    --accent-foreground: oklch(0.985 0.004 240);
   }
 
   :root,
   .light,
   [data-theme="light"] {
-    --background: oklch(0.958 0.013 85);
-    --foreground: oklch(0.25 0.018 50);
-    --surface: oklch(0.989 0.007 85);
-    --surface-foreground: oklch(0.25 0.018 50);
-    --surface-secondary: oklch(0.945 0.014 82);
-    --surface-secondary-foreground: oklch(0.25 0.018 50);
-    --surface-tertiary: oklch(0.922 0.017 80);
-    --surface-tertiary-foreground: oklch(0.25 0.018 50);
-    --overlay: oklch(0.995 0.004 85);
-    --overlay-foreground: oklch(0.25 0.018 50);
-    --muted: oklch(0.522 0.02 62);
-    --default: oklch(0.932 0.013 80);
-    --default-foreground: oklch(0.25 0.018 50);
-    --field-background: oklch(0.995 0.004 85);
-    --field-foreground: oklch(0.25 0.018 50);
-    --segment: oklch(0.995 0.004 85);
-    --segment-foreground: oklch(0.25 0.018 50);
-    --border: oklch(0.892 0.016 78);
-    --separator: oklch(0.918 0.013 80);
+    --background: oklch(0.955 0.008 245);
+    --foreground: oklch(0.21 0.022 255);
+    --surface: oklch(0.993 0.003 240);
+    --surface-foreground: oklch(0.21 0.022 255);
+    --surface-secondary: oklch(0.938 0.009 242);
+    --surface-secondary-foreground: oklch(0.21 0.022 255);
+    --surface-tertiary: oklch(0.912 0.011 242);
+    --surface-tertiary-foreground: oklch(0.21 0.022 255);
+    --overlay: oklch(0.996 0.002 240);
+    --overlay-foreground: oklch(0.21 0.022 255);
+    --muted: oklch(0.43 0.02 252);
+    --default: oklch(0.925 0.009 242);
+    --default-foreground: oklch(0.21 0.022 255);
+    --field-background: oklch(0.996 0.002 240);
+    --field-foreground: oklch(0.21 0.022 255);
+    --segment: oklch(0.996 0.002 240);
+    --segment-foreground: oklch(0.21 0.022 255);
+    --border: oklch(0.872 0.012 242);
+    --separator: oklch(0.902 0.01 242);
+    --success: oklch(0.56 0.145 154);
+    --danger: oklch(0.55 0.2 25);
+    --warning: oklch(0.68 0.15 72);
   }
 
   .dark,
   [data-theme="dark"] {
-    --background: oklch(0.185 0.012 55);
-    --foreground: oklch(0.955 0.008 80);
-    --surface: oklch(0.225 0.014 55);
-    --surface-foreground: oklch(0.955 0.008 80);
-    --surface-secondary: oklch(0.258 0.015 55);
-    --surface-secondary-foreground: oklch(0.955 0.008 80);
-    --surface-tertiary: oklch(0.29 0.016 55);
-    --surface-tertiary-foreground: oklch(0.955 0.008 80);
-    --overlay: oklch(0.245 0.014 55);
-    --overlay-foreground: oklch(0.955 0.008 80);
-    --muted: oklch(0.72 0.015 70);
-    --default: oklch(0.29 0.012 55);
-    --default-foreground: oklch(0.955 0.008 80);
-    --field-background: oklch(0.255 0.014 55);
-    --field-foreground: oklch(0.955 0.008 80);
-    --segment: oklch(0.28 0.014 55);
-    --segment-foreground: oklch(0.955 0.008 80);
-    --accent: oklch(0.68 0.125 42);
-    --accent-foreground: oklch(0.17 0.01 50);
-    --border: oklch(0.315 0.013 55);
-    --separator: oklch(0.275 0.012 55);
+    --background: oklch(0.155 0.014 258);
+    --foreground: oklch(0.955 0.005 240);
+    --surface: oklch(0.195 0.016 258);
+    --surface-foreground: oklch(0.955 0.005 240);
+    --surface-secondary: oklch(0.235 0.017 258);
+    --surface-secondary-foreground: oklch(0.955 0.005 240);
+    --surface-tertiary: oklch(0.265 0.017 258);
+    --surface-tertiary-foreground: oklch(0.955 0.005 240);
+    --overlay: oklch(0.225 0.017 258);
+    --overlay-foreground: oklch(0.955 0.005 240);
+    --muted: oklch(0.72 0.014 245);
+    --default: oklch(0.27 0.013 258);
+    --default-foreground: oklch(0.955 0.005 240);
+    --field-background: oklch(0.215 0.015 258);
+    --field-foreground: oklch(0.955 0.005 240);
+    --segment: oklch(0.235 0.016 258);
+    --segment-foreground: oklch(0.955 0.005 240);
+    --accent: oklch(0.72 0.13 255);
+    --accent-foreground: oklch(0.16 0.02 258);
+    --border: oklch(0.3 0.014 258);
+    --separator: oklch(0.262 0.013 258);
+    --success: oklch(0.72 0.145 154);
+    --danger: oklch(0.68 0.18 25);
+    --warning: oklch(0.78 0.14 75);
   }
 }
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 84px;
+  scroll-padding-top: 88px;
 }
 
 body {
   margin: 0;
-  font-family:
-    "Inter", "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei", system-ui, -apple-system,
-    sans-serif;
-  font-size: 15.5px;
+  font-family: var(--font-sans);
+  font-size: 15px;
   line-height: 1.6;
+  font-feature-settings: "cv11", "ss01";
   -webkit-font-smoothing: antialiased;
   background-color: var(--background);
   background-image:
-    radial-gradient(
-      1100px 560px at 88% -12%,
-      color-mix(in oklab, var(--accent) 10%, transparent) 0%,
-      transparent 62%
+    linear-gradient(
+      to right,
+      color-mix(in oklab, var(--foreground) 4.5%, transparent) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      color-mix(in oklab, var(--foreground) 4.5%, transparent) 1px,
+      transparent 1px
     ),
     radial-gradient(
-      900px 520px at -8% 6%,
-      color-mix(in oklab, var(--warning) 8%, transparent) 0%,
-      transparent 58%
+      1000px 480px at 82% -10%,
+      color-mix(in oklab, var(--accent) 11%, transparent) 0%,
+      transparent 64%
     );
+  background-size:
+    44px 44px,
+    44px 44px,
+    100% 100%;
+  background-position: center top;
   background-attachment: fixed;
   color: var(--foreground);
 }
 
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
+.table-root--primary {
+  border-radius: calc(var(--radius) * 2);
+}
+
+.table__column {
+  padding-block: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+}
+
+.table__cell {
+  padding-block: 0.625rem;
+}
+
+.search-field__input::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+
+::selection {
+  background: color-mix(in oklab, var(--accent) 24%, transparent);
 }
 
 @layer utilities {
@@ -103,6 +144,44 @@ body {
   }
 
   .price-same {
-    color: color-mix(in oklab, var(--muted) 82%, var(--foreground));
+    color: color-mix(in oklab, var(--muted) 88%, var(--foreground));
+  }
+
+  .risk-low {
+    color: color-mix(in oklab, var(--success) 62%, var(--foreground));
+  }
+
+  .risk-medium {
+    color: color-mix(in oklab, var(--warning) 58%, var(--foreground));
+  }
+
+  .reveal {
+    animation: rise-in 0.4s cubic-bezier(0.22, 0.8, 0.24, 1) both;
+  }
+
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }

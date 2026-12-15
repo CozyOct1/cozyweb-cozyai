@@ -1,11 +1,10 @@
-import {Card} from "@heroui/react";
-
 import {cheapestRow, localOf, money, priceOf} from "../lib/format.js";
-import {compareLabel, DeltaChip, priceToneClass} from "./common.jsx";
+import {compareLabel, DeltaMark, priceToneClass} from "./common.jsx";
 import {Flag} from "./media.jsx";
-import {GlobeIcon} from "./icons.jsx";
 
-export default function Highlights({product, rate, currency}) {
+export default function Highlights({product, rate, currency, tab}) {
+  if (tab === "play") return null;
+
   const rows = product.appstore || [];
   const us = rows.find((r) => r.code === "US") || rows[0];
 
@@ -21,40 +20,47 @@ export default function Highlights({product, rate, currency}) {
         .filter(Boolean)
     : [];
 
+  if (!cards.length) return null;
+
   return (
-    <section className="mx-auto w-full max-w-[1180px] px-5 pb-4 sm:px-7">
-      {cards.length ? (
-        <div className="grid grid-cols-[repeat(auto-fit,minmax(210px,1fr))] gap-3">
-          {cards.map(({plan, best, pct}, index) => (
-            <Card key={plan.key} variant={index === 0 ? "default" : "secondary"}>
-              <Card.Header className="flex flex-row items-center justify-between gap-2">
-                <span className="text-sm font-medium text-muted">{plan.label}</span>
-                <DeltaChip delta={pct} />
-              </Card.Header>
-              <Card.Content>
-                <p
-                  className={`text-[1.6rem] leading-tight font-bold tracking-tight tabular-nums ${priceToneClass(pct)}`}
-                  title={`本地标价 ${localOf(best, plan.key)}/月${compareLabel(pct) ? ` · ${compareLabel(pct)}` : ""}`}
-                >
-                  {money(priceOf(best, plan.key), rate, currency)}
-                  <span className="ms-1 text-xs font-medium text-muted">/月</span>
-                </p>
-                <div className="mt-1.5 flex items-center gap-1.5 text-xs">
-                  <Flag code={best.code} className="w-4" />
-                  <span className="font-medium text-foreground">{best.name}</span>
-                </div>
-              </Card.Content>
-            </Card>
+    <section
+      aria-label="App Store 各档最低价"
+      className="mx-auto w-full max-w-[1220px] px-5 pb-5 sm:px-8 sm:pb-7"
+    >
+      <div
+        className="reveal overflow-hidden rounded-2xl bg-separator shadow-surface"
+        style={{animationDelay: "120ms"}}
+      >
+        <div className="flex items-center justify-between border-b border-separator bg-surface px-4 py-2 font-mono text-[11px] tracking-[0.04em] text-muted sm:px-5">
+          <span>App Store · 各档最低价</span>
+          <span>较美国</span>
+        </div>
+        <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,150px),1fr))] gap-px sm:grid-cols-[repeat(auto-fit,minmax(min(100%,200px),1fr))]">
+          {cards.map(({plan, best, pct}) => (
+            <article key={plan.key} className="bg-surface p-3.5 sm:p-4">
+              <div className="flex items-center justify-between gap-2">
+                <span className="truncate font-mono text-[11px] tracking-[0.04em] text-muted">
+                  {plan.label}
+                </span>
+                <DeltaMark delta={pct} />
+              </div>
+              <p
+                className={`mt-2.5 font-mono text-[1.4rem] leading-none font-semibold tracking-[-0.055em] tabular-nums sm:mt-3 sm:text-[1.9rem] ${priceToneClass(pct)}`}
+                title={`本地标价 ${localOf(best, plan.key)}/月${compareLabel(pct) ? ` · ${compareLabel(pct)}` : ""}`}
+              >
+                {money(priceOf(best, plan.key), rate, currency)}
+                <span className="ms-1 font-sans text-xs font-medium tracking-normal text-muted">
+                  /月
+                </span>
+              </p>
+              <div className="mt-2.5 flex items-center gap-2 text-xs sm:mt-3.5">
+                <Flag code={best.code} className="w-4" />
+                <span className="truncate font-medium text-foreground">{best.name}</span>
+              </div>
+            </article>
           ))}
         </div>
-      ) : (
-        <Card variant="secondary">
-          <Card.Content className="flex flex-row items-center gap-2 text-sm text-muted">
-            <GlobeIcon className="size-4" />
-            <span>暂无商店价格</span>
-          </Card.Content>
-        </Card>
-      )}
+      </div>
     </section>
   );
 }

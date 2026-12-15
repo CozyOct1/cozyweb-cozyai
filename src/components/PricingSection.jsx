@@ -1,22 +1,21 @@
 import {
   Button,
+  Popover,
   SearchField,
   Table,
   Tabs,
   ToggleButton,
   ToggleButtonGroup,
-  Popover,
 } from "@heroui/react";
 
 import {localOf, money, priceOf} from "../lib/format.js";
-import {compareLabel, DeltaChip, priceToneClass, RiskChip} from "./common.jsx";
+import {compareLabel, DeltaMark, priceToneClass, RiskIcon} from "./common.jsx";
 import {
   CalendarIcon,
   InfoIcon,
   PlayIcon,
   ShieldCheckIcon,
   StoreIcon,
-  TrendIcon,
 } from "./icons.jsx";
 import {Flag} from "./media.jsx";
 
@@ -57,45 +56,56 @@ function sortRows(rows, descriptor, tab) {
 function RowDetails({row, product, tab, snapshot}) {
   return (
     <Popover>
-      <Button isIconOnly aria-label={`查看 ${row.name} 详情`} size="sm" variant="ghost">
+      <Button
+        isIconOnly
+        aria-label={`查看 ${row.name} 详情`}
+        className="size-8 min-w-8"
+        size="sm"
+        variant="ghost"
+      >
         <InfoIcon className="size-4" />
       </Button>
-      <Popover.Content className="max-w-72">
+      <Popover.Content
+        className="w-[22rem] max-w-[calc(100vw-2rem)]"
+        placement="bottom"
+      >
         <Popover.Dialog>
-          <Popover.Heading>
+          <Popover.Heading className="text-sm">
             {row.name} · {row.code}
           </Popover.Heading>
-          <div className="mt-3 space-y-2 text-sm">
-            {tab === "appstore" ? (
-              product.plans.map((plan) => (
-                <div key={plan.key} className="flex items-center justify-between gap-4">
+          {tab === "appstore" ? (
+            <div className="mt-2.5 grid grid-cols-2 gap-x-4 gap-y-1.5 text-xs">
+              {product.plans.map((plan) => (
+                <div key={plan.key} className="flex items-center justify-between gap-2">
                   <span className="text-muted">{plan.label}</span>
-                  <span className="font-medium tabular-nums">{localOf(row, plan.key)}/月</span>
+                  <span className="font-mono font-medium whitespace-nowrap tabular-nums">
+                    {localOf(row, plan.key)}/月
+                  </span>
                 </div>
-              ))
-            ) : (
-              <div className="flex items-center justify-between gap-4">
-                <span className="text-muted">价格区间</span>
-                <span className="font-medium tabular-nums">{row.local}</span>
-              </div>
-            )}
-          </div>
-          <dl className="mt-3 space-y-2 border-t border-separator pt-3 text-sm">
+              ))}
+            </div>
+          ) : (
+            <div className="mt-2.5 flex items-center justify-between gap-4 text-xs">
+              <span className="text-muted">价格区间</span>
+              <span className="font-mono font-medium tabular-nums">{row.local}</span>
+            </div>
+          )}
+          <dl className="mt-2.5 space-y-1.5 border-t border-separator pt-2.5 text-xs">
             <div className="flex items-start justify-between gap-4">
               <dt className="shrink-0 text-muted">税费</dt>
               <dd className="text-end">{row.tax}</dd>
             </div>
             <div className="flex items-start justify-between gap-4">
-              <dt className="shrink-0 text-muted">账户风险</dt>
+              <dt className="shrink-0 text-muted">风险</dt>
               <dd className="text-end">
                 {row.risk === "medium"
-                  ? "中 — 可能需要本地账单地址、IP 与礼品卡"
+                  ? "中 — 可能需本地账单地址、IP 与礼品卡"
                   : "低 — 一般可直接订阅"}
               </dd>
             </div>
             <div className="flex items-center justify-between gap-4">
               <dt className="text-muted">快照</dt>
-              <dd className="tabular-nums">{snapshot}</dd>
+              <dd className="font-mono tabular-nums">{snapshot}</dd>
             </div>
           </dl>
         </Popover.Dialog>
@@ -106,9 +116,9 @@ function RowDetails({row, product, tab, snapshot}) {
 
 function RowName({row}) {
   return (
-    <span className="flex items-center gap-2">
-      <Flag code={row.code} className="w-4" />
-      <span className="font-medium">{row.name}</span>
+    <span className="flex items-center gap-2.5">
+      <Flag code={row.code} className="w-4.5" />
+      <span>{row.name}</span>
       <span className="sr-only">{row.code}</span>
     </span>
   );
@@ -140,22 +150,22 @@ function MobileCards({
 
   return (
     <div className="md:hidden">
-      <div className="space-y-2">
+      <div className="overflow-hidden divide-y divide-separator rounded-2xl bg-surface shadow-surface">
         {rows.map((row) => (
-          <div key={row.code} className="rounded-xl border border-border bg-surface p-3">
+          <article key={row.code} className="p-4">
             <div className="flex items-center gap-2">
               <RowName row={row} />
               <span className="ms-auto">
-                <DeltaChip delta={row.delta} />
+                <DeltaMark delta={row.delta} />
               </span>
             </div>
-            <div className="mt-2 space-y-1 border-t border-separator pt-2">
+            <div className="mt-2.5 space-y-1.5 border-t border-separator pt-2.5">
               {isApp ? (
                 product.plans.map((plan) => (
                   <div key={plan.key} className="flex items-baseline justify-between gap-3 text-sm">
                     <span className="text-muted">{plan.label}</span>
                     <span
-                      className={`font-semibold tabular-nums ${priceToneClass(pctOf(row, plan))}`}
+                      className={`font-mono text-[13.5px] font-medium tabular-nums ${priceToneClass(pctOf(row, plan))}`}
                       title={cellTitle(row, plan)}
                     >
                       {money(priceOf(row, plan.key), rate, currency)}
@@ -166,7 +176,7 @@ function MobileCards({
                 <div className="flex items-baseline justify-between gap-3 text-sm">
                   <span className="text-muted">区间</span>
                   <span
-                    className={`font-semibold tabular-nums ${priceToneClass(row.delta)}`}
+                    className={`font-mono text-[13.5px] font-medium tabular-nums ${priceToneClass(row.delta)}`}
                     title={`本地标价 ${row.local}${compareLabel(row.delta) ? ` · ${compareLabel(row.delta)}` : ""}`}
                   >
                     {money(row.min, rate, currency)} – {money(row.max, rate, currency)}
@@ -174,34 +184,39 @@ function MobileCards({
                 </div>
               )}
             </div>
-            <div className="mt-2 flex items-center justify-between">
-              <RiskChip risk={row.risk} />
-              <RowDetails product={product} row={row} snapshot={snapshot} tab={isApp ? "appstore" : "play"} />
+            <div className="mt-2.5 flex items-center justify-between">
+              <RiskIcon risk={row.risk} />
+              <RowDetails
+                product={product}
+                row={row}
+                snapshot={snapshot}
+                tab={isApp ? "appstore" : "play"}
+              />
             </div>
-          </div>
+          </article>
         ))}
+        {hidden > 0 ? (
+          <Button
+            aria-label={`展开其余 ${hidden} 个地区`}
+            className="h-11 w-full rounded-none text-sm text-accent"
+            size="sm"
+            variant="ghost"
+            onPress={() => onShowAll(true)}
+          >
+            展开其余 {hidden} 个地区
+          </Button>
+        ) : showAll && !q && rows.length > PAGE ? (
+          <Button
+            aria-label="收起地区"
+            className="h-11 w-full rounded-none text-sm text-accent"
+            size="sm"
+            variant="ghost"
+            onPress={() => onShowAll(false)}
+          >
+            收起
+          </Button>
+        ) : null}
       </div>
-      {hidden > 0 ? (
-        <Button
-          aria-label={`展开其余 ${hidden} 个地区`}
-          className="mt-2"
-          size="sm"
-          variant="ghost"
-          onPress={() => onShowAll(true)}
-        >
-          +{hidden}
-        </Button>
-      ) : showAll && !q && rows.length > PAGE ? (
-        <Button
-          aria-label="收起地区"
-          className="mt-2"
-          size="sm"
-          variant="ghost"
-          onPress={() => onShowAll(false)}
-        >
-          −
-        </Button>
-      ) : null}
     </div>
   );
 }
@@ -259,51 +274,60 @@ export default function PricingSection({
   };
 
   return (
-    <section className="mx-auto w-full max-w-[1180px] scroll-mt-20 px-5 py-8 sm:px-7" id="pricing">
-      <div className="mb-3 flex flex-wrap items-center gap-3">
-        <h2 className="text-xl font-bold tracking-tight">价格</h2>
-
-        <div
-          aria-label="价格对比美国：绿色低于，灰色相同，红色高于"
-          className="ms-auto flex items-center gap-2 text-[11px] text-muted"
-          role="note"
-        >
-          <span className="inline-flex items-center gap-1" title="低于美国">
-            <span className="size-2 rounded-full bg-success" />
-            低
-          </span>
-          <span className="inline-flex items-center gap-1" title="与美国相同">
-            <span className="size-2 rounded-full bg-foreground/35" />
-            同
-          </span>
-          <span className="inline-flex items-center gap-1" title="高于美国">
-            <span className="size-2 rounded-full bg-danger" />
-            高
+    <section className="mx-auto w-full max-w-[1220px] scroll-mt-20 px-5 pt-5 pb-8 sm:px-8" id="pricing">
+      <div className="mb-4 flex flex-wrap items-end justify-between gap-x-5 gap-y-3">
+        <div className="flex items-baseline gap-3">
+          <h2 className="text-2xl leading-none font-extrabold tracking-[-0.035em]">价格</h2>
+          <span className="font-mono text-xs text-muted tabular-nums">
+            {q ? `${sorted.length} / ${sourceRows.length}` : sourceRows.length} 地区
           </span>
         </div>
 
-        <ToggleButtonGroup
-          aria-label="显示货币"
-          disallowEmptySelection
-          selectionMode="single"
-          selectedKeys={[currency]}
-          size="sm"
-          onSelectionChange={(keys) => {
-            const next = [...keys][0];
-            if (next) onCurrencyChange(String(next));
-          }}
-        >
-          <ToggleButton aria-label="人民币" id="cny">
-            ¥
-          </ToggleButton>
-          <ToggleButton aria-label="美元" id="usd">
-            <ToggleButtonGroup.Separator />$
-          </ToggleButton>
-        </ToggleButtonGroup>
+        {hasApp || hasPlay ? (
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+            <div
+              aria-label="价格对比美国：绿色低于，灰色相同，红色高于"
+            className="flex items-center gap-2.5 font-mono text-[11px] text-muted"
+            role="note"
+          >
+            <span className="inline-flex items-center gap-1" title="低于美国">
+              <span className="size-2 rounded-full bg-success" />
+              低
+            </span>
+            <span className="inline-flex items-center gap-1" title="与美国相同">
+              <span className="size-2 rounded-full bg-foreground/35" />
+              同
+            </span>
+            <span className="inline-flex items-center gap-1" title="高于美国">
+              <span className="size-2 rounded-full bg-danger" />
+              高
+            </span>
+          </div>
+
+          <ToggleButtonGroup
+            aria-label="显示货币"
+            disallowEmptySelection
+            selectionMode="single"
+            selectedKeys={[currency]}
+            size="sm"
+            onSelectionChange={(keys) => {
+              const next = [...keys][0];
+              if (next) onCurrencyChange(String(next));
+            }}
+          >
+            <ToggleButton aria-label="人民币" id="cny">
+              ¥
+            </ToggleButton>
+            <ToggleButton aria-label="美元" id="usd">
+              <ToggleButtonGroup.Separator />$
+            </ToggleButton>
+          </ToggleButtonGroup>
+          </div>
+        ) : null}
       </div>
 
-      <div className="mb-3 flex flex-wrap items-center gap-2">
-        {hasApp || hasPlay ? (
+      {hasApp || hasPlay ? (
+        <div className="mb-3 flex flex-wrap items-center gap-x-4 gap-y-2">
           <Tabs
             selectedKey={tab}
             variant="secondary"
@@ -316,26 +340,25 @@ export default function PricingSection({
           >
             <Tabs.ListContainer>
               <Tabs.List aria-label="选择商店">
-                <Tabs.Tab className="gap-1.5 whitespace-nowrap" id="appstore" isDisabled={!hasApp}>
+                <Tabs.Tab className="h-8 gap-1.5 px-2.5 text-sm whitespace-nowrap" id="appstore" isDisabled={!hasApp}>
                   <StoreIcon className="size-3.5" />
                   App Store
-                  <span className="text-xs text-muted tabular-nums">{appRows.length}</span>
+                  <span className="font-mono text-xs text-muted tabular-nums">{appRows.length}</span>
                   <Tabs.Indicator />
                 </Tabs.Tab>
-                <Tabs.Tab className="gap-1.5 whitespace-nowrap" id="play" isDisabled={!hasPlay}>
+                <Tabs.Tab className="h-8 gap-1.5 px-2.5 text-sm whitespace-nowrap" id="play" isDisabled={!hasPlay}>
                   <PlayIcon className="size-3.5" />
                   Play
-                  <span className="text-xs text-muted tabular-nums">{playRows.length}</span>
+                  <span className="font-mono text-xs text-muted tabular-nums">{playRows.length}</span>
                   <Tabs.Indicator />
                 </Tabs.Tab>
               </Tabs.List>
             </Tabs.ListContainer>
           </Tabs>
-        ) : null}
 
         <SearchField
           aria-label="搜索国家或地区"
-          className="w-full sm:ml-auto sm:w-56"
+          className="w-full sm:ms-auto sm:w-60"
           value={query}
           onChange={onQueryChange}
         >
@@ -345,11 +368,16 @@ export default function PricingSection({
             <SearchField.ClearButton />
           </SearchField.Group>
         </SearchField>
-      </div>
+        </div>
+      ) : null}
 
       {!hasApp && !hasPlay ? (
-        <div className="rounded-2xl border border-border bg-surface px-6 py-8 text-center text-sm text-muted">
+        <div className="rounded-2xl bg-surface px-6 py-8 text-center text-sm text-muted shadow-surface">
           暂无商店价格
+        </div>
+      ) : sorted.length === 0 ? (
+        <div className="rounded-2xl bg-surface px-6 py-8 text-center text-sm text-muted shadow-surface">
+          没有匹配的地区
         </div>
       ) : (
         <>
@@ -395,22 +423,19 @@ export default function PricingSection({
                         )}
                       </Table.Column>
                     )}
-                    <Table.Column allowsSorting id="delta" width={92}>
+                    <Table.Column allowsSorting id="delta" width={104}>
                       {({sortDirection}) => (
-                        <SortHeader sortDirection={sortDirection}>
-                          <span className="sr-only">对比美国</span>
-                          <TrendIcon aria-hidden="true" className="size-4" />
-                        </SortHeader>
+                        <SortHeader label="较美国" sortDirection={sortDirection} />
                       )}
                     </Table.Column>
-                    <Table.Column id="risk" width={56}>
-                      <span className="inline-flex justify-center">
-                        <ShieldCheckIcon className="size-4" />
-                        <span className="sr-only">账户风险</span>
+                    <Table.Column id="risk" width={84}>
+                      <span className="inline-flex items-center gap-1">
+                        <ShieldCheckIcon className="size-3.5" />
+                        风险
                       </span>
                     </Table.Column>
-                    <Table.Column id="details" width={52}>
-                      <span className="sr-only">详情</span>
+                    <Table.Column id="details" width={68}>
+                      详情
                     </Table.Column>
                   </Table.Header>
                   <Table.Body>
@@ -423,7 +448,7 @@ export default function PricingSection({
                           product.plans.map((plan) => (
                             <Table.Cell key={plan.key}>
                               <span
-                                className={`block font-semibold tabular-nums ${priceToneClass(appPct(row, plan))}`}
+                                className={`block font-mono text-[13.5px] font-medium tabular-nums ${priceToneClass(appPct(row, plan))}`}
                                 title={cellTitle(row, plan)}
                               >
                                 {money(priceOf(row, plan.key), rate, currency)}
@@ -433,7 +458,7 @@ export default function PricingSection({
                         ) : (
                           <Table.Cell>
                             <span
-                              className={`block font-semibold tabular-nums ${priceToneClass(row.delta)}`}
+                              className={`block font-mono text-[13.5px] font-medium tabular-nums ${priceToneClass(row.delta)}`}
                               title={playTitle(row)}
                             >
                               {money(row.min, rate, currency)} – {money(row.max, rate, currency)}
@@ -441,10 +466,10 @@ export default function PricingSection({
                           </Table.Cell>
                         )}
                         <Table.Cell>
-                          <DeltaChip delta={row.delta} />
+                          <DeltaMark delta={row.delta} />
                         </Table.Cell>
                         <Table.Cell>
-                          <RiskChip risk={row.risk} />
+                          <RiskIcon risk={row.risk} />
                         </Table.Cell>
                         <Table.Cell>
                           <RowDetails product={product} row={row} snapshot={snapshot} tab={tab} />
@@ -458,17 +483,24 @@ export default function PricingSection({
                 <Table.Footer>
                   <Button
                     aria-label={`展开其余 ${hidden} 个地区`}
+                    className="text-sm text-accent"
                     size="sm"
                     variant="ghost"
                     onPress={() => onShowAll(true)}
                   >
-                    +{hidden}
+                    展开其余 {hidden} 个地区
                   </Button>
                 </Table.Footer>
               ) : showAll && sorted.length > PAGE && !q ? (
                 <Table.Footer>
-                  <Button aria-label="收起地区" size="sm" variant="ghost" onPress={() => onShowAll(false)}>
-                    −
+                  <Button
+                    aria-label="收起地区"
+                    className="text-sm text-accent"
+                    size="sm"
+                    variant="ghost"
+                    onPress={() => onShowAll(false)}
+                  >
+                    收起
                   </Button>
                 </Table.Footer>
               ) : null}
@@ -477,9 +509,10 @@ export default function PricingSection({
         </>
       )}
 
-      <p className="mt-2 flex items-center gap-1.5 text-[11px] text-muted">
+      <p className="mt-2.5 flex items-center gap-1.5 font-mono text-[11px] text-muted">
         <CalendarIcon className="size-3.5" />
         <span className="tabular-nums">
+          {q ? `${sorted.length} / ` : ""}
           {isApp ? appRows.length : playRows.length} · {snapshot}
         </span>
         <span className="sr-only">个地区，快照日期</span>
