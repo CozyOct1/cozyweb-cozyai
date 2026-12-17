@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:24:54Z",
+  "generatedAt": "2026-12-17T23:37:22Z",
   "rate": 6.7119,
   "rateAsOf": "Thu, 17 Dec 2026 00:02:32 +0000",
   "rates": {
@@ -172,11 +172,11 @@
   },
   "sources": {
     "apple": {
-      "updatedAt": "2026-12-17T01:24:54Z",
+      "updatedAt": "2026-12-17T23:37:22Z",
       "status": "partial"
     },
     "play": {
-      "updatedAt": "2026-12-17T01:24:54Z",
+      "updatedAt": "2026-12-17T23:37:22Z",
       "status": "ok"
     }
   },
@@ -1537,10 +1537,10 @@
         {
           "code": "BR",
           "name": "巴西",
-          "min": 31.9,
-          "max": 3015.63,
-          "local": "R$27.50 – R$2,599.90",
-          "delta": -76,
+          "min": 127.59,
+          "max": 1594.86,
+          "local": "R$110.00 – R$1,375.00",
+          "delta": -5,
           "tax": "各州税率不同；无全国统一增值税",
           "risk": "low"
         },
@@ -1607,10 +1607,10 @@
         {
           "code": "MX",
           "name": "墨西哥",
-          "min": 35.35,
-          "max": 3332.99,
-          "local": "MX$105.00 – MX$9,899.00",
-          "delta": -74,
+          "min": 134.34,
+          "max": 1679.29,
+          "local": "MX$399.00 – MX$4,987.50",
+          "delta": 0,
           "tax": "已含 16% IVA",
           "risk": "low"
         },
@@ -1727,10 +1727,10 @@
         {
           "code": "FR",
           "name": "法国",
-          "min": 35.91,
-          "max": 3662.77,
-          "local": "€5.00 – €509.99",
-          "delta": -73,
+          "min": 158.01,
+          "max": 1975.06,
+          "local": "€22.00 – €275.00",
+          "delta": 18,
           "tax": "已含 20% 增值税",
           "risk": "low"
         },
@@ -1786,6 +1786,33 @@
         }
       ],
       "changes": [
+        {
+          "code": "BR",
+          "name": "巴西",
+          "date": "2026-12-17",
+          "plan": "最低价",
+          "from": "R$27.50",
+          "to": "R$110.00",
+          "pct": 300.0
+        },
+        {
+          "code": "MX",
+          "name": "墨西哥",
+          "date": "2026-12-17",
+          "plan": "最低价",
+          "from": "MX$105.00",
+          "to": "MX$399.00",
+          "pct": 280.0
+        },
+        {
+          "code": "FR",
+          "name": "法国",
+          "date": "2026-12-17",
+          "plan": "最低价",
+          "from": "€5.00",
+          "to": "€22.00",
+          "pct": 340.0
+        },
         {
           "code": "BR",
           "name": "巴西",
@@ -2348,10 +2375,10 @@
         {
           "code": "AU",
           "name": "澳大利亚",
-          "min": 1.68,
-          "max": 2362.82,
-          "local": "$0.39 – $549.99",
-          "delta": 394,
+          "min": 0.43,
+          "max": 66589.91,
+          "local": "$0.10 – $15,500.00",
+          "delta": 26,
           "tax": "已含 10% GST",
           "risk": "low"
         },
@@ -2458,20 +2485,20 @@
         {
           "code": "DE",
           "name": "德国",
-          "min": 0.65,
-          "max": 58533.64,
-          "local": "€0.09 – €8,149.99",
-          "delta": 91,
+          "min": 0.36,
+          "max": 6751.13,
+          "local": "€0.05 – €940.00",
+          "delta": 6,
           "tax": "已含 19% 增值税",
           "risk": "low"
         },
         {
           "code": "DK",
           "name": "丹麦",
-          "min": 0.39,
-          "max": 61559.76,
-          "local": "0,40 kr. – 63.799,00 kr.",
-          "delta": 15,
+          "min": 39.56,
+          "max": 3762.15,
+          "local": "41,00 kr. – 3.899,00 kr.",
+          "delta": 11535,
           "tax": "已含 25% 增值税",
           "risk": "low"
         },
@@ -2507,6 +2534,33 @@
         }
       ],
       "changes": [
+        {
+          "code": "AU",
+          "name": "澳大利亚",
+          "date": "2026-12-17",
+          "plan": "最低价",
+          "from": "$0.39",
+          "to": "$0.10",
+          "pct": -74.4
+        },
+        {
+          "code": "DE",
+          "name": "德国",
+          "date": "2026-12-17",
+          "plan": "最低价",
+          "from": "€0.09",
+          "to": "€0.05",
+          "pct": -44.4
+        },
+        {
+          "code": "DK",
+          "name": "丹麦",
+          "date": "2026-12-17",
+          "plan": "最低价",
+          "from": "0,40 kr.",
+          "to": "41,00 kr.",
+          "pct": 10150.0
+        },
         {
           "code": "AU",
           "name": "澳大利亚",
@@ -3078,10 +3132,10 @@
         {
           "code": "LK",
           "name": "斯里兰卡",
-          "min": 122.36,
-          "max": 1529.53,
-          "local": "LKR 6,075.00 – LKR 75,937.50",
-          "delta": 265,
+          "min": 33.74,
+          "max": 17120.63,
+          "local": "LKR 1,675.00 – LKR 850,000.00",
+          "delta": 1,
           "tax": "已含 18% 增值税",
           "risk": "medium"
         },
@@ -3108,10 +3162,10 @@
         {
           "code": "EG",
           "name": "埃及",
-          "min": 49.53,
+          "min": 34.67,
           "max": 16716.82,
-          "local": "EGP 399.99 – EGP 134,999.90",
-          "delta": 48,
+          "local": "EGP 279.99 – EGP 134,999.90",
+          "delta": 4,
           "tax": "已含 14% 增值税",
           "risk": "medium"
         },
@@ -3258,10 +3312,10 @@
         {
           "code": "DE",
           "name": "德国",
-          "min": 50.2,
+          "min": 35.84,
           "max": 15800.51,
-          "local": "€6.99 – €2,200.00",
-          "delta": 50,
+          "local": "€4.99 – €2,200.00",
+          "delta": 7,
           "tax": "已含 19% 增值税",
           "risk": "low"
         },
@@ -3307,6 +3361,33 @@
         }
       ],
       "changes": [
+        {
+          "code": "LK",
+          "name": "斯里兰卡",
+          "date": "2026-12-17",
+          "plan": "最低价",
+          "from": "LKR 6,075.00",
+          "to": "LKR 1,675.00",
+          "pct": -72.4
+        },
+        {
+          "code": "EG",
+          "name": "埃及",
+          "date": "2026-12-17",
+          "plan": "最低价",
+          "from": "EGP 399.99",
+          "to": "EGP 279.99",
+          "pct": -30.0
+        },
+        {
+          "code": "DE",
+          "name": "德国",
+          "date": "2026-12-17",
+          "plan": "最低价",
+          "from": "€6.99",
+          "to": "€4.99",
+          "pct": -28.6
+        },
         {
           "code": "LK",
           "name": "斯里兰卡",
@@ -4796,10 +4877,10 @@
         {
           "code": "ZA",
           "name": "南非",
-          "min": 4.18,
-          "max": 1598.48,
-          "local": "R 10,99 – R 4 199,99",
-          "delta": -37,
+          "min": 7.23,
+          "max": 742.15,
+          "local": "R 18,99 – R 1 949,99",
+          "delta": 9,
           "tax": "已含 15% 增值税",
           "risk": "low"
         },
@@ -4846,10 +4927,10 @@
         {
           "code": "DK",
           "name": "丹麦",
-          "min": 4.82,
-          "max": 1639.37,
-          "local": "5,00 kr. – 1.699,00 kr.",
-          "delta": -27,
+          "min": 7.72,
+          "max": 790.25,
+          "local": "8,00 kr. – 819,00 kr.",
+          "delta": 16,
           "tax": "已含 25% 增值税",
           "risk": "low"
         },
@@ -4885,6 +4966,24 @@
         }
       ],
       "changes": [
+        {
+          "code": "ZA",
+          "name": "南非",
+          "date": "2026-12-17",
+          "plan": "最低价",
+          "from": "R 10,99",
+          "to": "R 18,99",
+          "pct": 72.8
+        },
+        {
+          "code": "DK",
+          "name": "丹麦",
+          "date": "2026-12-17",
+          "plan": "最低价",
+          "from": "5,00 kr.",
+          "to": "8,00 kr.",
+          "pct": 60.0
+        },
         {
           "code": "ZA",
           "name": "南非",
@@ -5506,10 +5605,10 @@
         {
           "code": "CO",
           "name": "哥伦比亚",
-          "min": 121.4,
-          "max": 1510.4,
-          "local": "COP 63,490 – COP 789,900",
-          "delta": 262,
+          "min": 35.37,
+          "max": 13863.01,
+          "local": "COP 18,500 – COP 7,250,000",
+          "delta": 5,
           "tax": "已含 19% IVA",
           "risk": "medium"
         },
@@ -5526,10 +5625,10 @@
         {
           "code": "ZA",
           "name": "南非",
-          "min": 5.71,
-          "max": 1484.31,
-          "local": "R 14,99 – R 3 899,99",
-          "delta": -83,
+          "min": 37.67,
+          "max": 13948.7,
+          "local": "R 98,99 – R 36 649,99",
+          "delta": 12,
           "tax": "已含 15% 增值税",
           "risk": "low"
         },
@@ -5615,6 +5714,24 @@
         }
       ],
       "changes": [
+        {
+          "code": "CO",
+          "name": "哥伦比亚",
+          "date": "2026-12-17",
+          "plan": "最低价",
+          "from": "COP 63,490",
+          "to": "COP 18,500",
+          "pct": -70.9
+        },
+        {
+          "code": "ZA",
+          "name": "南非",
+          "date": "2026-12-17",
+          "plan": "最低价",
+          "from": "R 14,99",
+          "to": "R 98,99",
+          "pct": 560.4
+        },
         {
           "code": "CO",
           "name": "哥伦比亚",
@@ -5973,10 +6090,10 @@
         {
           "code": "ID",
           "name": "印度尼西亚",
-          "min": 4.44,
+          "min": 49.5,
           "max": 1200.84,
-          "local": "Rp 12.198 – Rp 3.299.000",
-          "delta": -93,
+          "local": "Rp 136.000 – Rp 3.299.000",
+          "delta": -26,
           "tax": "已含 11% 增值税",
           "risk": "medium"
         },
@@ -6023,10 +6140,10 @@
         {
           "code": "VN",
           "name": "越南",
-          "min": 5.79,
+          "min": 53.97,
           "max": 1310.44,
-          "local": "₫22,517 – ₫5,099,000",
-          "delta": -91,
+          "local": "₫210,000 – ₫5,099,000",
+          "delta": -20,
           "tax": "已含 10% 增值税",
           "risk": "medium"
         },
@@ -6212,6 +6329,24 @@
         }
       ],
       "changes": [
+        {
+          "code": "ID",
+          "name": "印度尼西亚",
+          "date": "2026-12-17",
+          "plan": "最低价",
+          "from": "Rp 12.198",
+          "to": "Rp 136.000",
+          "pct": 1014.9
+        },
+        {
+          "code": "VN",
+          "name": "越南",
+          "date": "2026-12-17",
+          "plan": "最低价",
+          "from": "₫22,517",
+          "to": "₫210,000",
+          "pct": 832.6
+        },
         {
           "code": "ID",
           "name": "印度尼西亚",
@@ -7385,10 +7520,10 @@
         {
           "code": "CO",
           "name": "哥伦比亚",
-          "min": 121.4,
-          "max": 1510.4,
-          "local": "COP 63,490 – COP 789,900",
-          "delta": -5,
+          "min": 118.55,
+          "max": 2657.87,
+          "local": "COP 62,000 – COP 1,390,000",
+          "delta": -7,
           "tax": "已含 19% IVA",
           "risk": "medium"
         },
@@ -7494,6 +7629,15 @@
         }
       ],
       "changes": [
+        {
+          "code": "CO",
+          "name": "哥伦比亚",
+          "date": "2026-12-17",
+          "plan": "最低价",
+          "from": "COP 63,490",
+          "to": "COP 62,000",
+          "pct": -2.3
+        },
         {
           "code": "CO",
           "name": "哥伦比亚",
@@ -7802,14 +7946,14 @@
           "name": "德国",
           "prices": {
             "monthly": {
-              "cny": 165.76,
+              "cny": 165.12,
               "local": "22,99 €"
             }
           },
-          "delta": 24,
+          "delta": 23,
           "tax": "已含 19% 增值税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "FR",
@@ -7844,14 +7988,14 @@
           "name": "丹麦",
           "prices": {
             "monthly": {
-              "cny": 172.55,
+              "cny": 172.72,
               "local": "179,00 kr"
             }
           },
           "delta": 29,
           "tax": "已含 25% 增值税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         }
       ],
       "play": [
@@ -7868,20 +8012,20 @@
         {
           "code": "ID",
           "name": "印度尼西亚",
-          "min": 30.94,
-          "max": 12190.36,
-          "local": "Rp 85.000 – Rp 33.490.000",
-          "delta": -8,
+          "min": 26.94,
+          "max": 542.36,
+          "local": "Rp 74.000 – Rp 1.490.000",
+          "delta": -20,
           "tax": "已含 11% 增值税",
           "risk": "medium"
         },
         {
           "code": "LK",
           "name": "斯里兰卡",
-          "min": 122.36,
-          "max": 1529.53,
-          "local": "LKR 6,075.00 – LKR 75,937.50",
-          "delta": 265,
+          "min": 30.21,
+          "max": 599.22,
+          "local": "LKR 1,500.00 – LKR 29,750.00",
+          "delta": -10,
           "tax": "已含 18% 增值税",
           "risk": "medium"
         },
@@ -7899,8 +8043,8 @@
           "code": "BO",
           "name": "玻利维亚",
           "min": 19.75,
-          "max": 7757.44,
-          "local": "BOB 34.99 – BOB 13,739.99",
+          "max": 383.91,
+          "local": "BOB 34.99 – BOB 679.99",
           "delta": -41,
           "tax": "已含 13% IVA",
           "risk": "medium"
@@ -7968,20 +8112,20 @@
         {
           "code": "PK",
           "name": "巴基斯坦",
-          "min": 0.7,
-          "max": 407.32,
-          "local": "Rs 29.00 – Rs 16,800.00",
-          "delta": -98,
+          "min": 2.67,
+          "max": 2477.84,
+          "local": "Rs 110.00 – Rs 102,200.00",
+          "delta": -92,
           "tax": "数字服务销售税按省 15–16% 不同",
           "risk": "medium"
         },
         {
           "code": "PH",
           "name": "菲律宾",
-          "min": 0.73,
-          "max": 356.32,
-          "local": "₱7.00 – ₱3,400.00",
-          "delta": -98,
+          "min": 28.82,
+          "max": 576.4,
+          "local": "₱275.00 – ₱5,500.00",
+          "delta": -14,
           "tax": "已含 12% 增值税",
           "risk": "medium"
         },
@@ -7998,10 +8142,10 @@
         {
           "code": "CO",
           "name": "哥伦比亚",
-          "min": 0.69,
-          "max": 485.68,
-          "local": "COP 359 – COP 254,000",
-          "delta": -98,
+          "min": 2.87,
+          "max": 2868.21,
+          "local": "COP 1,500 – COP 1,500,000",
+          "delta": -91,
           "tax": "已含 19% IVA",
           "risk": "medium"
         },
@@ -8107,6 +8251,51 @@
         }
       ],
       "changes": [
+        {
+          "code": "ID",
+          "name": "印度尼西亚",
+          "date": "2026-12-17",
+          "plan": "最低价",
+          "from": "Rp 85.000",
+          "to": "Rp 74.000",
+          "pct": -12.9
+        },
+        {
+          "code": "LK",
+          "name": "斯里兰卡",
+          "date": "2026-12-17",
+          "plan": "最低价",
+          "from": "LKR 6,075.00",
+          "to": "LKR 1,500.00",
+          "pct": -75.3
+        },
+        {
+          "code": "PK",
+          "name": "巴基斯坦",
+          "date": "2026-12-17",
+          "plan": "最低价",
+          "from": "Rs 29.00",
+          "to": "Rs 110.00",
+          "pct": 279.3
+        },
+        {
+          "code": "PH",
+          "name": "菲律宾",
+          "date": "2026-12-17",
+          "plan": "最低价",
+          "from": "₱7.00",
+          "to": "₱275.00",
+          "pct": 3828.6
+        },
+        {
+          "code": "CO",
+          "name": "哥伦比亚",
+          "date": "2026-12-17",
+          "plan": "最低价",
+          "from": "COP 359",
+          "to": "COP 1,500",
+          "pct": 317.8
+        },
         {
           "code": "ID",
           "name": "印度尼西亚",
@@ -8264,378 +8453,378 @@
           "name": "菲律宾",
           "prices": {
             "standard": {
-              "cny": 52.05,
+              "cny": 52.3,
               "local": "₱ 499.00"
             },
             "pro": {
-              "cny": 207.56,
+              "cny": 208.55,
               "local": "₱ 1,990.00"
             }
           },
           "delta": -22,
           "tax": "已含 12% 增值税",
           "risk": "medium",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "BR",
           "name": "巴西",
           "prices": {
             "standard": {
-              "cny": 57.87,
+              "cny": 57.88,
               "local": "R$ 49,90"
             },
             "pro": {
-              "cny": 231.82,
+              "cny": 231.86,
               "local": "R$ 199,90"
             }
           },
           "delta": -14,
           "tax": "州税（ICMS）7–25% 不同",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "CA",
           "name": "加拿大",
           "prices": {
             "standard": {
-              "cny": 65.13,
+              "cny": 64.98,
               "local": "$14.00"
             },
             "pro": {
-              "cny": 227.96,
+              "cny": 227.43,
               "local": "$49.00"
             }
           },
           "delta": -3,
           "tax": "各省 5–15% GST/HST 不同；标价不含税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "PK",
           "name": "巴基斯坦",
           "prices": {
             "standard": {
-              "cny": 70.21,
+              "cny": 70.31,
               "local": "Rs 2,900.00"
             },
             "pro": {
-              "cny": 239.67,
+              "cny": 240.03,
               "local": "Rs 9,900.00"
             }
           },
           "delta": 5,
           "tax": "数字服务销售税按省 15–16% 不同",
           "risk": "medium",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "JP",
           "name": "日本",
           "prices": {
             "standard": {
-              "cny": 62.15,
+              "cny": 62.11,
               "local": "¥1,500"
             },
             "pro": {
-              "cny": 248.6,
+              "cny": 248.44,
               "local": "¥6,000"
             }
           },
           "delta": -7,
           "tax": "已含 10% 消费税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "TR",
           "name": "土耳其",
           "prices": {
             "standard": {
-              "cny": 58.86,
+              "cny": 58.81,
               "local": "₺449,99"
             },
             "pro": {
-              "cny": 196.2,
+              "cny": 196.05,
               "local": "₺1.499,99"
             }
           },
           "delta": -12,
           "tax": "已含 20% 增值税",
           "risk": "medium",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "AU",
           "name": "澳大利亚",
           "prices": {
             "standard": {
-              "cny": 64.75,
+              "cny": 64.44,
               "local": "$15.00"
             },
             "pro": {
-              "cny": 254.66,
+              "cny": 253.47,
               "local": "$59.00"
             }
           },
-          "delta": -3,
+          "delta": -4,
           "tax": "已含 10% GST",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "AR",
           "name": "阿根廷",
           "prices": {
             "standard": {
-              "cny": 67.07,
+              "cny": 67.12,
               "local": "USD 10.00"
             },
             "pro": {
-              "cny": 248.17,
+              "cny": 248.34,
               "local": "USD 37.00"
             }
           },
           "delta": 0,
           "tax": "已含 21% IVA",
           "risk": "medium",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "US",
           "name": "美国",
           "prices": {
             "standard": {
-              "cny": 67.07,
+              "cny": 67.12,
               "local": "US$10.00"
             },
             "pro": {
-              "cny": 248.17,
+              "cny": 248.34,
               "local": "US$37.00"
             }
           },
           "delta": 0,
           "tax": "各州销售税 0–10% 不同",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "BO",
           "name": "玻利维亚",
           "prices": {
             "standard": {
-              "cny": 67.07,
+              "cny": 67.12,
               "local": "USD 10.00"
             },
             "pro": {
-              "cny": 248.17,
+              "cny": 248.34,
               "local": "USD 37.00"
             }
           },
           "delta": 0,
           "tax": "已含 13% IVA",
           "risk": "medium",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "MX",
           "name": "墨西哥",
           "prices": {
             "standard": {
-              "cny": 67.32,
+              "cny": 67.0,
               "local": "$199.00"
             },
             "pro": {
-              "cny": 270.3,
+              "cny": 269.02,
               "local": "$799.00"
             }
           },
           "delta": 0,
           "tax": "已含 16% IVA",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "TH",
           "name": "泰国",
           "prices": {
             "standard": {
-              "cny": 78.73,
+              "cny": 78.78,
               "local": "฿399.00"
             },
             "pro": {
-              "cny": 254.54,
+              "cny": 254.72,
               "local": "฿1,290.00"
             }
           },
           "delta": 17,
           "tax": "已含 7% 增值税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "TW",
           "name": "台湾",
           "prices": {
             "standard": {
-              "cny": 64.8,
+              "cny": 64.77,
               "local": "NT$320.00"
             },
             "pro": {
-              "cny": 240.97,
+              "cny": 240.86,
               "local": "NT$1,190.00"
             }
           },
-          "delta": -3,
+          "delta": -4,
           "tax": "已含 5% 增值税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "IN",
           "name": "印度",
           "prices": {
             "standard": {
-              "cny": 72.57,
+              "cny": 72.77,
               "local": "₹ 999"
             },
             "pro": {
-              "cny": 290.52,
+              "cny": 291.31,
               "local": "₹ 3,999"
             }
           },
           "delta": 8,
           "tax": "已含 18% GST",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "KR",
           "name": "韩国",
           "prices": {
             "standard": {
-              "cny": 70.71,
+              "cny": 69.8,
               "local": "￦14,000"
             },
             "pro": {
-              "cny": 277.8,
+              "cny": 274.23,
               "local": "￦55,000"
             }
           },
-          "delta": 5,
+          "delta": 4,
           "tax": "已含 10% 增值税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "NG",
           "name": "尼日利亚",
           "prices": {
             "standard": {
-              "cny": 72.07,
+              "cny": 72.22,
               "local": "₦ 14,900.00"
             },
             "pro": {
-              "cny": 289.72,
+              "cny": 290.35,
               "local": "₦ 59,900.00"
             }
           },
-          "delta": 7,
+          "delta": 8,
           "tax": "已含 7.5% 增值税",
           "risk": "medium",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "SG",
           "name": "新加坡",
           "prices": {
             "standard": {
-              "cny": 77.33,
+              "cny": 77.17,
               "local": "S$ 14.98"
             },
             "pro": {
-              "cny": 258.0,
+              "cny": 257.47,
               "local": "S$ 49.98"
             }
           },
           "delta": 15,
           "tax": "已含 9% 消费税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "DE",
           "name": "德国",
           "prices": {
             "standard": {
-              "cny": 72.1,
+              "cny": 71.82,
               "local": "10,00 €"
             },
             "pro": {
-              "cny": 281.2,
+              "cny": 280.1,
               "local": "39,00 €"
             }
           },
           "delta": 7,
           "tax": "已含 19% 增值税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "FR",
           "name": "法国",
           "prices": {
             "standard": {
-              "cny": 72.1,
+              "cny": 71.82,
               "local": "10,00 €"
             },
             "pro": {
-              "cny": 281.2,
+              "cny": 280.1,
               "local": "39,00 €"
             }
           },
           "delta": 7,
           "tax": "已含 20% 增值税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "GB",
           "name": "英国",
           "prices": {
             "standard": {
-              "cny": 86.21,
+              "cny": 85.78,
               "local": "£10.00"
             },
             "pro": {
-              "cny": 336.22,
+              "cny": 334.53,
               "local": "£39.00"
             }
           },
-          "delta": 29,
+          "delta": 28,
           "tax": "已含 20% 增值税",
           "risk": "low",
-          "snapshot": "12-15"
+          "snapshot": "12-17"
         },
         {
           "code": "DK",
           "name": "丹麦",
           "prices": {
             "standard": {
-              "cny": 85.87,
+              "cny": 85.88,
               "local": "89,00 kr"
             },
             "pro": {
-              "cny": 288.49,
+              "cny": 288.51,
               "local": "299,00 kr"
             }
           },
           "delta": 28,
           "tax": "已含 25% 增值税",
           "risk": "low",
-          "snapshot": "12-15"
+          "snapshot": "12-17"
         }
       ],
       "play": [
@@ -9003,108 +9192,108 @@
           "name": "菲律宾",
           "prices": {
             "basic": {
-              "cny": 94.91,
+              "cny": 95.37,
               "local": "₱ 910.00"
             },
             "advanced": {
-              "cny": 464.13,
+              "cny": 466.36,
               "local": "₱ 4,450.00"
             }
           },
-          "delta": -6,
+          "delta": -5,
           "tax": "已含 12% 增值税",
           "risk": "medium",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "BR",
           "name": "巴西",
           "prices": {
             "basic": {
-              "cny": 85.7,
+              "cny": 85.72,
               "local": "R$ 73,90"
             },
             "advanced": {
-              "cny": 463.88,
+              "cny": 463.96,
               "local": "R$ 400,00"
             }
           },
           "delta": -15,
           "tax": "州税（ICMS）7–25% 不同",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "CA",
           "name": "加拿大",
           "prices": {
             "basic": {
-              "cny": 95.32,
+              "cny": 95.1,
               "local": "$20.49"
             },
             "advanced": {
-              "cny": 511.7,
+              "cny": 510.51,
               "local": "$109.99"
             }
           },
-          "delta": -5,
+          "delta": -6,
           "tax": "各省 5–15% GST/HST 不同；标价不含税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "PK",
           "name": "巴基斯坦",
           "prices": {
             "basic": {
-              "cny": 94.2,
+              "cny": 94.56,
               "local": "Rs 3,900.00"
             },
             "advanced": {
-              "cny": 528.95,
+              "cny": 530.97,
               "local": "Rs 21,900.00"
             }
           },
           "delta": -6,
           "tax": "数字服务销售税按省 15–16% 不同",
           "risk": "medium",
-          "snapshot": "12-14"
+          "snapshot": "12-17"
         },
         {
           "code": "JP",
           "name": "日本",
           "prices": {
             "basic": {
-              "cny": 98.61,
+              "cny": 98.55,
               "local": "¥2,380"
             },
             "advanced": {
-              "cny": 430.91,
+              "cny": 430.64,
               "local": "¥10,400"
             }
           },
           "delta": -2,
           "tax": "已含 10% 消费税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "TR",
           "name": "土耳其",
           "prices": {
             "basic": {
-              "cny": 94.05,
+              "cny": 93.97,
               "local": "₺719,00"
             },
             "advanced": {
-              "cny": 490.5,
+              "cny": 490.12,
               "local": "₺3.749,99"
             }
           },
-          "delta": -6,
+          "delta": -7,
           "tax": "已含 20% 增值税",
           "risk": "medium",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "AU",
@@ -9129,198 +9318,198 @@
           "name": "美国",
           "prices": {
             "basic": {
-              "cny": 100.53,
+              "cny": 100.68,
               "local": "US$15.00"
             },
             "advanced": {
-              "cny": 529.44,
+              "cny": 530.24,
               "local": "US$79.00"
             }
           },
           "delta": 0,
           "tax": "各州销售税 0–10% 不同",
           "risk": "low",
-          "snapshot": "12-15"
+          "snapshot": "12-17"
         },
         {
           "code": "BO",
           "name": "玻利维亚",
           "prices": {
             "basic": {
-              "cny": 100.61,
+              "cny": 100.68,
               "local": "USD 15.00"
             },
             "advanced": {
-              "cny": 536.52,
+              "cny": 536.88,
               "local": "USD 79.99"
             }
           },
           "delta": 0,
           "tax": "已含 13% IVA",
           "risk": "medium",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "MX",
           "name": "墨西哥",
           "prices": {
             "basic": {
-              "cny": 89.54,
+              "cny": 89.23,
               "local": "$265.00"
             },
             "advanced": {
-              "cny": 456.17,
+              "cny": 454.54,
               "local": "$1,350.00"
             }
           },
           "delta": -11,
           "tax": "已含 16% IVA",
           "risk": "low",
-          "snapshot": "12-15"
+          "snapshot": "12-17"
         },
         {
           "code": "TH",
           "name": "泰国",
           "prices": {
             "basic": {
-              "cny": 106.55,
+              "cny": 106.62,
               "local": "฿540.00"
             },
             "advanced": {
-              "cny": 513.02,
+              "cny": 513.38,
               "local": "฿2,600.00"
             }
           },
           "delta": 6,
           "tax": "已含 7% 增值税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "TW",
           "name": "台湾",
           "prices": {
             "basic": {
-              "cny": 98.98,
+              "cny": 99.18,
               "local": "NT$490.00"
             },
             "advanced": {
-              "cny": 515.1,
+              "cny": 516.12,
               "local": "NT$2,550.00"
             }
           },
-          "delta": -2,
+          "delta": -1,
           "tax": "已含 5% 增值税",
           "risk": "low",
-          "snapshot": "12-14"
+          "snapshot": "12-17"
         },
         {
           "code": "KR",
           "name": "韩国",
           "prices": {
             "basic": {
-              "cny": 108.6,
+              "cny": 107.2,
               "local": "￦21,500"
             },
             "advanced": {
-              "cny": 565.71,
+              "cny": 558.43,
               "local": "￦112,000"
             }
           },
-          "delta": 8,
+          "delta": 6,
           "tax": "已含 10% 增值税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "SG",
           "name": "新加坡",
           "prices": {
             "basic": {
-              "cny": 103.24,
+              "cny": 103.03,
               "local": "S$ 20.00"
             },
             "advanced": {
-              "cny": 521.27,
+              "cny": 520.19,
               "local": "S$ 100.98"
             }
           },
-          "delta": 3,
+          "delta": 2,
           "tax": "已含 9% 消费税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "DE",
           "name": "德国",
           "prices": {
             "basic": {
-              "cny": 100.87,
+              "cny": 100.48,
               "local": "13,99 €"
             },
             "advanced": {
-              "cny": 490.3,
+              "cny": 488.38,
               "local": "68,00 €"
             }
           },
           "delta": 0,
           "tax": "已含 19% 增值税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "FR",
           "name": "法国",
           "prices": {
             "basic": {
-              "cny": 100.87,
+              "cny": 100.48,
               "local": "13,99 €"
             },
             "advanced": {
-              "cny": 490.3,
+              "cny": 488.38,
               "local": "68,00 €"
             }
           },
           "delta": 0,
           "tax": "已含 20% 增值税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "GB",
           "name": "英国",
           "prices": {
             "basic": {
-              "cny": 102.44,
+              "cny": 102.07,
               "local": "£11.90"
             },
             "advanced": {
-              "cny": 473.48,
+              "cny": 471.77,
               "local": "£55.00"
             }
           },
-          "delta": 2,
+          "delta": 1,
           "tax": "已含 20% 增值税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "DK",
           "name": "丹麦",
           "prices": {
             "basic": {
-              "cny": 124.35,
+              "cny": 124.47,
               "local": "129,00 kr"
             },
             "advanced": {
-              "cny": 491.62,
+              "cny": 492.1,
               "local": "510,00 kr"
             }
           },
           "delta": 24,
           "tax": "已含 25% 增值税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         }
       ],
       "play": [
@@ -9683,462 +9872,462 @@
           "name": "菲律宾",
           "prices": {
             "standard": {
-              "cny": 104.2,
+              "cny": 104.7,
               "local": "₱ 999.00"
             },
             "pro": {
-              "cny": 207.56,
+              "cny": 208.55,
               "local": "₱ 1,990.00"
             },
             "max": {
-              "cny": 624.76,
+              "cny": 627.75,
               "local": "₱ 5,990.00"
             }
           },
           "delta": 4,
           "tax": "已含 12% 增值税",
           "risk": "medium",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "BR",
           "name": "巴西",
           "prices": {
             "standard": {
-              "cny": 115.85,
+              "cny": 115.87,
               "local": "R$ 99,90"
             },
             "pro": {
-              "cny": 231.82,
+              "cny": 231.86,
               "local": "R$ 199,90"
             },
             "max": {
-              "cny": 695.7,
+              "cny": 695.82,
               "local": "R$ 599,90"
             }
           },
           "delta": 15,
           "tax": "州税（ICMS）7–25% 不同",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "CA",
           "name": "加拿大",
           "prices": {
             "standard": {
-              "cny": 92.97,
+              "cny": 92.78,
               "local": "$19.99"
             },
             "pro": {
-              "cny": 227.89,
+              "cny": 227.43,
               "local": "$49.00"
             },
             "max": {
-              "cny": 599.96,
+              "cny": 598.75,
               "local": "$129.00"
             }
           },
           "delta": -8,
           "tax": "各省 5–15% GST/HST 不同；标价不含税",
           "risk": "low",
-          "snapshot": "12-14"
+          "snapshot": "12-17"
         },
         {
           "code": "PK",
           "name": "巴基斯坦",
           "prices": {
             "standard": {
-              "cny": 94.42,
+              "cny": 94.56,
               "local": "Rs 3,900.00"
             },
             "pro": {
-              "cny": 239.67,
+              "cny": 240.03,
               "local": "Rs 9,900.00"
             },
             "max": {
-              "cny": 602.8,
+              "cny": 603.7,
               "local": "Rs 24,900.00"
             }
           },
           "delta": -6,
           "tax": "数字服务销售税按省 15–16% 不同",
           "risk": "medium",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "JP",
           "name": "日本",
           "prices": {
             "standard": {
-              "cny": 103.58,
+              "cny": 103.52,
               "local": "¥2,500"
             },
             "pro": {
-              "cny": 207.17,
+              "cny": 207.04,
               "local": "¥5,000"
             },
             "max": {
-              "cny": 621.5,
+              "cny": 621.11,
               "local": "¥15,000"
             }
           },
           "delta": 3,
           "tax": "已含 10% 消费税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "TR",
           "name": "土耳其",
           "prices": {
             "standard": {
-              "cny": 104.64,
+              "cny": 104.56,
               "local": "₺799,99"
             },
             "pro": {
-              "cny": 261.6,
+              "cny": 261.4,
               "local": "₺1.999,99"
             },
             "max": {
-              "cny": 654.0,
+              "cny": 653.5,
               "local": "₺4.999,99"
             }
           },
           "delta": 4,
           "tax": "已含 20% 增值税",
           "risk": "medium",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "AU",
           "name": "澳大利亚",
           "prices": {
             "standard": {
-              "cny": 99.23,
+              "cny": 98.77,
               "local": "$22.99"
             },
             "pro": {
-              "cny": 254.66,
+              "cny": 253.47,
               "local": "$59.00"
             },
             "max": {
-              "cny": 643.14,
+              "cny": 640.12,
               "local": "$149.00"
             }
           },
-          "delta": -1,
+          "delta": -2,
           "tax": "已含 10% GST",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "AR",
           "name": "阿根廷",
           "prices": {
             "standard": {
-              "cny": 100.54,
+              "cny": 100.61,
               "local": "USD 14.99"
             },
             "pro": {
-              "cny": 234.76,
+              "cny": 234.92,
               "local": "USD 35.00"
             },
             "max": {
-              "cny": 637.19,
+              "cny": 637.63,
               "local": "USD 95.00"
             }
           },
           "delta": 0,
           "tax": "已含 21% IVA",
           "risk": "medium",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "US",
           "name": "美国",
           "prices": {
             "standard": {
-              "cny": 100.54,
+              "cny": 100.61,
               "local": "US$14.99"
             },
             "pro": {
-              "cny": 234.76,
+              "cny": 234.92,
               "local": "US$35.00"
             },
             "max": {
-              "cny": 637.19,
+              "cny": 637.63,
               "local": "US$95.00"
             }
           },
           "delta": 0,
           "tax": "各州销售税 0–10% 不同",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "BO",
           "name": "玻利维亚",
           "prices": {
             "standard": {
-              "cny": 100.25,
+              "cny": 100.61,
               "local": "USD 14.99"
             },
             "pro": {
-              "cny": 234.08,
+              "cny": 234.92,
               "local": "USD 35.00"
             },
             "max": {
-              "cny": 635.35,
+              "cny": 637.63,
               "local": "USD 95.00"
             }
           },
           "delta": 0,
           "tax": "已含 13% IVA",
           "risk": "medium",
-          "snapshot": "12-14"
+          "snapshot": "12-17"
         },
         {
           "code": "MX",
           "name": "墨西哥",
           "prices": {
             "standard": {
-              "cny": 100.22,
+              "cny": 100.67,
               "local": "$299.00"
             },
             "pro": {
-              "cny": 267.82,
+              "cny": 269.02,
               "local": "$799.00"
             },
             "max": {
-              "cny": 670.06,
+              "cny": 673.06,
               "local": "$1,999.00"
             }
           },
           "delta": 0,
           "tax": "已含 16% IVA",
           "risk": "low",
-          "snapshot": "12-14"
+          "snapshot": "12-17"
         },
         {
           "code": "TH",
           "name": "泰国",
           "prices": {
             "standard": {
-              "cny": 98.46,
+              "cny": 98.53,
               "local": "฿499.00"
             },
             "pro": {
-              "cny": 254.54,
+              "cny": 254.72,
               "local": "฿1,290.00"
             },
             "max": {
-              "cny": 688.64,
+              "cny": 689.11,
               "local": "฿3,490.00"
             }
           },
           "delta": -2,
           "tax": "已含 7% 增值税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "TW",
           "name": "台湾",
           "prices": {
             "standard": {
-              "cny": 99.22,
+              "cny": 99.18,
               "local": "NT$490.00"
             },
             "pro": {
-              "cny": 240.97,
+              "cny": 240.86,
               "local": "NT$1,190.00"
             },
             "max": {
-              "cny": 605.47,
+              "cny": 605.18,
               "local": "NT$2,990.00"
             }
           },
           "delta": -1,
           "tax": "已含 5% 增值税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "IN",
           "name": "印度",
           "prices": {
             "standard": {
-              "cny": 108.9,
+              "cny": 109.2,
               "local": "₹ 1,499"
             },
             "pro": {
-              "cny": 254.19,
+              "cny": 254.89,
               "local": "₹ 3,499"
             },
             "max": {
-              "cny": 719.21,
+              "cny": 721.18,
               "local": "₹ 9,900"
             }
           },
-          "delta": 8,
+          "delta": 9,
           "tax": "已含 18% GST",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "KR",
           "name": "韩国",
           "prices": {
             "standard": {
-              "cny": 126.27,
+              "cny": 124.65,
               "local": "￦25,000"
             },
             "pro": {
-              "cny": 247.5,
+              "cny": 244.31,
               "local": "￦49,000"
             },
             "max": {
-              "cny": 651.58,
+              "cny": 643.19,
               "local": "￦129,000"
             }
           },
-          "delta": 26,
+          "delta": 24,
           "tax": "已含 10% 增值税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "NG",
           "name": "尼日利亚",
           "prices": {
             "standard": {
-              "cny": 120.44,
+              "cny": 120.7,
               "local": "₦ 24,900.00"
             },
             "pro": {
-              "cny": 289.72,
+              "cny": 290.35,
               "local": "₦ 59,900.00"
             },
             "max": {
-              "cny": 725.04,
+              "cny": 726.61,
               "local": "₦ 149,900.00"
             }
           },
           "delta": 20,
           "tax": "已含 7.5% 增值税",
           "risk": "medium",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "SG",
           "name": "新加坡",
           "prices": {
             "standard": {
-              "cny": 103.14,
+              "cny": 102.93,
               "local": "S$ 19.98"
             },
             "pro": {
-              "cny": 258.0,
+              "cny": 257.47,
               "local": "S$ 49.98"
             },
             "max": {
-              "cny": 670.97,
+              "cny": 669.58,
               "local": "S$ 129.98"
             }
           },
-          "delta": 3,
+          "delta": 2,
           "tax": "已含 9% 消费税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "DE",
           "name": "德国",
           "prices": {
             "standard": {
-              "cny": 129.71,
+              "cny": 129.21,
               "local": "17,99 €"
             },
             "pro": {
-              "cny": 281.2,
+              "cny": 280.1,
               "local": "39,00 €"
             },
             "max": {
-              "cny": 713.81,
+              "cny": 711.02,
               "local": "99,00 €"
             }
           },
-          "delta": 29,
+          "delta": 28,
           "tax": "已含 19% 增值税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "FR",
           "name": "法国",
           "prices": {
             "standard": {
-              "cny": 129.71,
+              "cny": 129.21,
               "local": "17,99 €"
             },
             "pro": {
-              "cny": 281.2,
+              "cny": 280.1,
               "local": "39,00 €"
             },
             "max": {
-              "cny": 713.81,
+              "cny": 711.02,
               "local": "99,00 €"
             }
           },
-          "delta": 29,
+          "delta": 28,
           "tax": "已含 20% 增值税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "GB",
           "name": "英国",
           "prices": {
             "standard": {
-              "cny": 129.05,
+              "cny": 128.58,
               "local": "£14.99"
             },
             "pro": {
-              "cny": 301.31,
+              "cny": 300.22,
               "local": "£35.00"
             },
             "max": {
-              "cny": 852.27,
+              "cny": 849.18,
               "local": "£99.00"
             }
           },
           "delta": 28,
           "tax": "已含 20% 增值税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "DK",
           "name": "丹麦",
           "prices": {
             "standard": {
-              "cny": 124.35,
+              "cny": 124.47,
               "local": "129,00 kr"
             },
             "pro": {
-              "cny": 288.23,
+              "cny": 288.51,
               "local": "299,00 kr"
             },
             "max": {
-              "cny": 770.21,
+              "cny": 770.96,
               "local": "799,00 kr"
             }
           },
           "delta": 24,
           "tax": "已含 25% 增值税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         }
       ],
       "play": [
@@ -10443,378 +10632,378 @@
           "name": "菲律宾",
           "prices": {
             "basic": {
-              "cny": 60.39,
+              "cny": 60.68,
               "local": "₱ 579.00"
             },
             "max": {
-              "cny": 134.55,
+              "cny": 135.19,
               "local": "₱ 1,290.00"
             }
           },
           "delta": -10,
           "tax": "已含 12% 增值税",
           "risk": "medium",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "BR",
           "name": "巴西",
           "prices": {
             "basic": {
-              "cny": 69.47,
+              "cny": 69.48,
               "local": "R$ 59,90"
             },
             "max": {
-              "cny": 173.84,
+              "cny": 173.87,
               "local": "R$ 149,90"
             }
           },
           "delta": 4,
           "tax": "州税（ICMS）7–25% 不同",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "CA",
           "name": "加拿大",
           "prices": {
             "basic": {
-              "cny": 62.76,
+              "cny": 62.61,
               "local": "$13.49"
             },
             "max": {
-              "cny": 162.78,
+              "cny": 162.4,
               "local": "$34.99"
             }
           },
-          "delta": -6,
+          "delta": -7,
           "tax": "各省 5–15% GST/HST 不同；标价不含税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "PK",
           "name": "巴基斯坦",
           "prices": {
             "basic": {
-              "cny": 58.1,
+              "cny": 58.19,
               "local": "Rs 2,400.00"
             },
             "max": {
-              "cny": 167.04,
+              "cny": 167.29,
               "local": "Rs 6,900.00"
             }
           },
           "delta": -13,
           "tax": "数字服务销售税按省 15–16% 不同",
           "risk": "medium",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "JP",
           "name": "日本",
           "prices": {
             "basic": {
-              "cny": 60.08,
+              "cny": 60.04,
               "local": "¥1,450"
             },
             "max": {
-              "cny": 145.02,
+              "cny": 144.93,
               "local": "¥3,500"
             }
           },
           "delta": -10,
           "tax": "已含 10% 消费税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "TR",
           "name": "土耳其",
           "prices": {
             "basic": {
-              "cny": 30.74,
+              "cny": 30.71,
               "local": "₺234,99"
             },
             "max": {
-              "cny": 130.8,
+              "cny": 130.7,
               "local": "₺999,99"
             }
           },
           "delta": -54,
           "tax": "已含 20% 增值税",
           "risk": "medium",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "AU",
           "name": "澳大利亚",
           "prices": {
             "basic": {
-              "cny": 71.18,
+              "cny": 70.84,
               "local": "$16.49"
             },
             "max": {
-              "cny": 172.61,
+              "cny": 171.8,
               "local": "$39.99"
             }
           },
           "delta": 6,
           "tax": "已含 10% GST",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "AR",
           "name": "阿根廷",
           "prices": {
             "basic": {
-              "cny": 67.01,
+              "cny": 67.05,
               "local": "USD 9.99"
             },
             "max": {
-              "cny": 167.62,
+              "cny": 167.73,
               "local": "USD 24.99"
             }
           },
           "delta": 0,
           "tax": "已含 21% IVA",
           "risk": "medium",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "US",
           "name": "美国",
           "prices": {
             "basic": {
-              "cny": 67.01,
+              "cny": 67.05,
               "local": "US$9.99"
             },
             "max": {
-              "cny": 167.62,
+              "cny": 167.73,
               "local": "US$24.99"
             }
           },
           "delta": 0,
           "tax": "各州销售税 0–10% 不同",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "BO",
           "name": "玻利维亚",
           "prices": {
             "basic": {
-              "cny": 66.81,
+              "cny": 67.05,
               "local": "USD 9.99"
             },
             "max": {
-              "cny": 167.13,
+              "cny": 167.73,
               "local": "USD 24.99"
             }
           },
           "delta": 0,
           "tax": "已含 13% IVA",
           "risk": "medium",
-          "snapshot": "12-14"
+          "snapshot": "12-17"
         },
         {
           "code": "MX",
           "name": "墨西哥",
           "prices": {
             "basic": {
-              "cny": 77.47,
+              "cny": 77.1,
               "local": "$229.00"
             },
             "max": {
-              "cny": 168.81,
+              "cny": 168.01,
               "local": "$499.00"
             }
           },
-          "delta": 16,
+          "delta": 15,
           "tax": "已含 16% IVA",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "TH",
           "name": "泰国",
           "prices": {
             "basic": {
-              "cny": 78.6,
+              "cny": 78.78,
               "local": "฿399.00"
             },
             "max": {
-              "cny": 196.81,
+              "cny": 197.26,
               "local": "฿999.00"
             }
           },
           "delta": 17,
           "tax": "已含 7% 增值税",
           "risk": "low",
-          "snapshot": "12-14"
+          "snapshot": "12-17"
         },
         {
           "code": "TW",
           "name": "台湾",
           "prices": {
             "basic": {
-              "cny": 68.85,
+              "cny": 68.82,
               "local": "NT$340.00"
             },
             "max": {
-              "cny": 159.97,
+              "cny": 159.9,
               "local": "NT$790.00"
             }
           },
           "delta": 3,
           "tax": "已含 5% 增值税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "IN",
           "name": "印度",
           "prices": {
             "basic": {
-              "cny": 70.39,
+              "cny": 70.59,
               "local": "₹ 969"
             },
             "max": {
-              "cny": 181.54,
+              "cny": 182.04,
               "local": "₹ 2,499"
             }
           },
           "delta": 5,
           "tax": "已含 18% GST",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "KR",
           "name": "韩国",
           "prices": {
             "basic": {
-              "cny": 78.29,
+              "cny": 77.28,
               "local": "￦15,500"
             },
             "max": {
-              "cny": 166.68,
+              "cny": 164.54,
               "local": "￦33,000"
             }
           },
-          "delta": 17,
+          "delta": 15,
           "tax": "已含 10% 增值税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "NG",
           "name": "尼日利亚",
           "prices": {
             "basic": {
-              "cny": 22.73,
+              "cny": 22.78,
               "local": "₦ 4,700.00"
             },
             "max": {
-              "cny": 96.25,
+              "cny": 96.46,
               "local": "₦ 19,900.00"
             }
           },
           "delta": -66,
           "tax": "已含 7.5% 增值税",
           "risk": "medium",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "SG",
           "name": "新加坡",
           "prices": {
             "basic": {
-              "cny": 77.33,
+              "cny": 77.17,
               "local": "S$ 14.98"
             },
             "max": {
-              "cny": 180.57,
+              "cny": 180.2,
               "local": "S$ 34.98"
             }
           },
           "delta": 15,
           "tax": "已含 9% 消费税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "DE",
           "name": "德国",
           "prices": {
             "basic": {
-              "cny": 86.46,
+              "cny": 86.11,
               "local": "11,99 €"
             },
             "max": {
-              "cny": 216.25,
+              "cny": 215.39,
               "local": "29,99 €"
             }
           },
-          "delta": 29,
+          "delta": 28,
           "tax": "已含 19% 增值税",
           "risk": "low",
-          "snapshot": "12-14"
+          "snapshot": "12-17"
         },
         {
           "code": "FR",
           "name": "法国",
           "prices": {
             "basic": {
-              "cny": 86.46,
+              "cny": 86.11,
               "local": "11,99 €"
             },
             "max": {
-              "cny": 216.25,
+              "cny": 215.39,
               "local": "29,99 €"
             }
           },
-          "delta": 29,
+          "delta": 28,
           "tax": "已含 20% 增值税",
           "risk": "low",
-          "snapshot": "12-14"
+          "snapshot": "12-17"
         },
         {
           "code": "GB",
           "name": "英国",
           "prices": {
             "basic": {
-              "cny": 90.31,
+              "cny": 89.98,
               "local": "£10.49"
             },
             "max": {
-              "cny": 215.13,
+              "cny": 214.35,
               "local": "£24.99"
             }
           },
-          "delta": 35,
+          "delta": 34,
           "tax": "已含 20% 增值税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "DK",
           "name": "丹麦",
           "prices": {
             "basic": {
-              "cny": 91.58,
+              "cny": 91.67,
               "local": "95,00 kr"
             },
             "max": {
-              "cny": 191.83,
+              "cny": 192.02,
               "local": "199,00 kr"
             }
           },
           "delta": 37,
           "tax": "已含 25% 增值税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         }
       ],
       "play": [
@@ -10851,10 +11040,10 @@
         {
           "code": "CA",
           "name": "加拿大",
-          "min": 6.45,
-          "max": 380.55,
-          "local": "$1.39 – $81.99",
-          "delta": -81,
+          "min": 32.44,
+          "max": 5105.55,
+          "local": "$6.99 – $1,099.99",
+          "delta": -3,
           "tax": "各省 5–15% GST/HST 不同",
           "risk": "low"
         },
@@ -11075,6 +11264,15 @@
           "name": "加拿大",
           "date": "2026-12-17",
           "plan": "最低价",
+          "from": "$1.39",
+          "to": "$6.99",
+          "pct": 402.9
+        },
+        {
+          "code": "CA",
+          "name": "加拿大",
+          "date": "2026-12-17",
+          "plan": "最低价",
           "from": "$6.99",
           "to": "$1.39",
           "pct": -80.1
@@ -11164,18 +11362,18 @@
           "name": "菲律宾",
           "prices": {
             "weekly": {
-              "cny": 31.19,
+              "cny": 31.34,
               "local": "₱ 299.00"
             },
             "pro": {
-              "cny": 207.56,
+              "cny": 208.55,
               "local": "₱ 1,990.00"
             }
           },
           "delta": -22,
           "tax": "已含 12% 增值税",
           "risk": "medium",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "BR",
@@ -11186,356 +11384,356 @@
               "local": "R$ 29,90"
             },
             "pro": {
-              "cny": 231.82,
+              "cny": 231.86,
               "local": "R$ 199,90"
             }
           },
-          "delta": -13,
+          "delta": -14,
           "tax": "州税（ICMS）7–25% 不同",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "CA",
           "name": "加拿大",
           "prices": {
             "weekly": {
-              "cny": 37.17,
+              "cny": 37.09,
               "local": "$7.99"
             },
             "pro": {
-              "cny": 181.44,
+              "cny": 181.02,
               "local": "$39.00"
             }
           },
-          "delta": -7,
+          "delta": -8,
           "tax": "各省 5–15% GST/HST 不同；标价不含税",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "PK",
           "name": "巴基斯坦",
           "prices": {
             "weekly": {
-              "cny": 41.16,
+              "cny": 41.22,
               "local": "Rs 1,700.00"
             },
             "pro": {
-              "cny": 191.25,
+              "cny": 191.54,
               "local": "Rs 7,900.00"
             }
           },
           "delta": 3,
           "tax": "数字服务销售税按省 15–16% 不同",
           "risk": "medium",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "JP",
           "name": "日本",
           "prices": {
             "weekly": {
-              "cny": 41.42,
+              "cny": 41.41,
               "local": "¥1,000"
             },
             "pro": {
-              "cny": 186.37,
+              "cny": 186.33,
               "local": "¥4,500"
             }
           },
           "delta": 3,
           "tax": "已含 10% 消费税",
           "risk": "low",
-          "snapshot": "12-14"
+          "snapshot": "12-17"
         },
         {
           "code": "TR",
           "name": "土耳其",
           "prices": {
             "weekly": {
-              "cny": 32.7,
+              "cny": 32.67,
               "local": "₺249,99"
             },
             "pro": {
-              "cny": 196.2,
+              "cny": 196.05,
               "local": "₺1.499,99"
             }
           },
-          "delta": -18,
+          "delta": -19,
           "tax": "已含 20% 增值税",
           "risk": "medium",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "AU",
           "name": "澳大利亚",
           "prices": {
             "weekly": {
-              "cny": 43.12,
+              "cny": 42.92,
               "local": "$9.99"
             },
             "pro": {
-              "cny": 211.5,
+              "cny": 210.51,
               "local": "$49.00"
             }
           },
-          "delta": 8,
+          "delta": 7,
           "tax": "已含 10% GST",
           "risk": "low",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "AR",
           "name": "阿根廷",
           "prices": {
             "weekly": {
-              "cny": 40.06,
+              "cny": 40.2,
               "local": "USD 5.99"
             },
             "pro": {
-              "cny": 193.95,
+              "cny": 194.64,
               "local": "USD 29.00"
             }
           },
           "delta": 0,
           "tax": "已含 21% IVA",
           "risk": "medium",
-          "snapshot": "12-14"
+          "snapshot": "12-17"
         },
         {
           "code": "US",
           "name": "美国",
           "prices": {
             "weekly": {
-              "cny": 40.06,
+              "cny": 40.2,
               "local": "US$5.99"
             },
             "pro": {
-              "cny": 193.95,
+              "cny": 194.64,
               "local": "US$29.00"
             }
           },
           "delta": 0,
           "tax": "各州销售税 0–10% 不同",
           "risk": "low",
-          "snapshot": "12-14"
+          "snapshot": "12-17"
         },
         {
           "code": "BO",
           "name": "玻利维亚",
           "prices": {
             "weekly": {
-              "cny": 40.18,
+              "cny": 40.2,
               "local": "USD 5.99"
             },
             "pro": {
-              "cny": 194.51,
+              "cny": 194.64,
               "local": "USD 29.00"
             }
           },
           "delta": 0,
           "tax": "已含 13% IVA",
           "risk": "medium",
-          "snapshot": "12-16"
+          "snapshot": "12-17"
         },
         {
           "code": "MX",
           "name": "墨西哥",
           "prices": {
             "weekly": {
-              "cny": 43.24,
+              "cny": 43.43,
               "local": "$129.00"
             },
             "pro": {
-              "cny": 200.78,
+              "cny": 201.68,
               "local": "$599.00"
             }
           },
           "delta": 8,
           "tax": "已含 16% IVA",
           "risk": "low",
-          "snapshot": "12-14"
+          "snapshot": "12-17"
         },
         {
           "code": "TH",
           "name": "泰国",
           "prices": {
             "weekly": {
-              "cny": 39.2,
+              "cny": 39.29,
               "local": "฿199.00"
             },
             "pro": {
-              "cny": 196.81,
+              "cny": 197.26,
               "local": "฿999.00"
             }
           },
           "delta": -2,
           "tax": "已含 7% 增值税",
           "risk": "low",
-          "snapshot": "12-14"
+          "snapshot": "12-17"
         },
         {
           "code": "TW",
           "name": "台湾",
           "prices": {
             "weekly": {
-              "cny": 38.38,
+              "cny": 38.46,
               "local": "NT$190.00"
             },
             "pro": {
-              "cny": 199.98,
+              "cny": 200.38,
               "local": "NT$990.00"
             }
           },
           "delta": -4,
           "tax": "已含 5% 增值税",
           "risk": "low",
-          "snapshot": "12-14"
+          "snapshot": "12-17"
         },
         {
           "code": "IN",
           "name": "印度",
           "prices": {
             "weekly": {
-              "cny": 43.15,
+              "cny": 43.63,
               "local": "₹ 599"
             },
             "pro": {
-              "cny": 216.02,
+              "cny": 218.47,
               "local": "₹ 2,999"
             }
           },
-          "delta": 8,
+          "delta": 9,
           "tax": "已含 18% GST",
           "risk": "low",
-          "snapshot": "12-14"
+          "snapshot": "12-17"
         },
         {
           "code": "KR",
           "name": "韩国",
           "prices": {
             "weekly": {
-              "cny": 44.23,
+              "cny": 43.88,
               "local": "￦8,800"
             },
             "pro": {
-              "cny": 221.14,
+              "cny": 219.38,
               "local": "￦44,000"
             }
           },
-          "delta": 10,
+          "delta": 9,
           "tax": "已含 10% 增值税",
           "risk": "low",
-          "snapshot": "12-14"
+          "snapshot": "12-17"
         },
         {
           "code": "NG",
           "name": "尼日利亚",
           "prices": {
             "weekly": {
-              "cny": 48.07,
+              "cny": 47.99,
               "local": "₦ 9,900.00"
             },
             "pro": {
-              "cny": 242.28,
+              "cny": 241.88,
               "local": "₦ 49,900.00"
             }
           },
-          "delta": 20,
+          "delta": 19,
           "tax": "已含 7.5% 增值税",
           "risk": "medium",
-          "snapshot": "12-14"
+          "snapshot": "12-17"
         },
         {
           "code": "SG",
           "name": "新加坡",
           "prices": {
             "weekly": {
-              "cny": 46.29,
+              "cny": 46.26,
               "local": "S$ 8.98"
             },
             "pro": {
-              "cny": 206.09,
+              "cny": 205.95,
               "local": "S$ 39.98"
             }
           },
-          "delta": 16,
+          "delta": 15,
           "tax": "已含 9% 消费税",
           "risk": "low",
-          "snapshot": "12-14"
+          "snapshot": "12-17"
         },
         {
           "code": "DE",
           "name": "德国",
           "prices": {
             "weekly": {
-              "cny": 50.4,
+              "cny": 50.2,
               "local": "6,99 €"
             },
             "pro": {
-              "cny": 252.38,
+              "cny": 251.37,
               "local": "35,00 €"
             }
           },
-          "delta": 26,
+          "delta": 25,
           "tax": "已含 19% 增值税",
           "risk": "low",
-          "snapshot": "12-14"
+          "snapshot": "12-17"
         },
         {
           "code": "FR",
           "name": "法国",
           "prices": {
             "weekly": {
-              "cny": 50.4,
+              "cny": 50.2,
               "local": "6,99 €"
             },
             "pro": {
-              "cny": 252.38,
+              "cny": 251.37,
               "local": "35,00 €"
             }
           },
-          "delta": 26,
+          "delta": 25,
           "tax": "已含 20% 增值税",
           "risk": "low",
-          "snapshot": "12-14"
+          "snapshot": "12-17"
         },
         {
           "code": "GB",
           "name": "英国",
           "prices": {
             "weekly": {
-              "cny": 51.74,
+              "cny": 51.38,
               "local": "£5.99"
             },
             "pro": {
-              "cny": 250.49,
+              "cny": 248.75,
               "local": "£29.00"
             }
           },
-          "delta": 29,
+          "delta": 28,
           "tax": "已含 20% 增值税",
           "risk": "low",
-          "snapshot": "12-14"
+          "snapshot": "12-17"
         },
         {
           "code": "DK",
           "name": "丹麦",
           "prices": {
             "weekly": {
-              "cny": 47.3,
+              "cny": 47.28,
               "local": "49,00 kr"
             },
             "pro": {
-              "cny": 240.37,
+              "cny": 240.26,
               "local": "249,00 kr"
             }
           },
           "delta": 18,
           "tax": "已含 25% 增值税",
           "risk": "low",
-          "snapshot": "12-14"
+          "snapshot": "12-17"
         }
       ],
       "play": [
@@ -11881,28 +12079,28 @@
           "name": "菲律宾",
           "prices": {
             "creator": {
-              "cny": 206.96,
+              "cny": 208.55,
               "local": "₱ 1,990.00"
             }
           },
-          "delta": 7,
+          "delta": 8,
           "tax": "已含 12% 增值税",
           "risk": "medium",
-          "snapshot": "12-14"
+          "snapshot": "12-17"
         },
         {
           "code": "BR",
           "name": "巴西",
           "prices": {
             "creator": {
-              "cny": 231.2,
+              "cny": 231.86,
               "local": "R$ 199,90"
             }
           },
-          "delta": 19,
+          "delta": 20,
           "tax": "州税（ICMS）7–25% 不同",
           "risk": "low",
-          "snapshot": "12-14"
+          "snapshot": "12-17"
         },
         {
           "code": "CA",
@@ -11937,14 +12135,14 @@
           "name": "日本",
           "prices": {
             "creator": {
-              "cny": 186.37,
+              "cny": 186.33,
               "local": "¥4,500"
             }
           },
           "delta": -4,
           "tax": "已含 10% 消费税",
           "risk": "low",
-          "snapshot": "12-14"
+          "snapshot": "12-17"
         },
         {
           "code": "TR",
@@ -12793,7 +12991,7 @@
           "min": 53.34,
           "max": 24241.91,
           "local": "R$45.99 – R$20,899.99",
-          "delta": 166,
+          "delta": -20,
           "tax": "各州税率不同；无全国统一增值税",
           "risk": "low"
         },
@@ -12803,7 +13001,7 @@
           "min": 57.88,
           "max": 26167.96,
           "local": "Rp 159.000 – Rp 71.890.000",
-          "delta": 188,
+          "delta": -14,
           "tax": "已含 11% 增值税",
           "risk": "medium"
         },
@@ -12813,7 +13011,7 @@
           "min": 59.42,
           "max": 27000.24,
           "local": "LKR 2,950.00 – LKR 1,340,500.00",
-          "delta": 196,
+          "delta": -11,
           "tax": "已含 18% 增值税",
           "risk": "medium"
         },
@@ -12823,7 +13021,7 @@
           "min": 55.65,
           "max": 25295.85,
           "local": "$11.99 – $5,449.99",
-          "delta": 177,
+          "delta": -17,
           "tax": "各省 5–15% GST/HST 不同",
           "risk": "low"
         },
@@ -12833,7 +13031,7 @@
           "min": 38.95,
           "max": 27732.57,
           "local": "BOB 68.99 – BOB 49,119.99",
-          "delta": 94,
+          "delta": -42,
           "tax": "已含 13% IVA",
           "risk": "medium"
         },
@@ -12843,7 +13041,7 @@
           "min": 64.39,
           "max": 29582.59,
           "local": "EGP 519.99 – EGP 238,899.99",
-          "delta": 221,
+          "delta": -4,
           "tax": "已含 14% 增值税",
           "risk": "medium"
         },
@@ -12853,7 +13051,7 @@
           "min": 59.88,
           "max": 27177.75,
           "local": "₫233,000 – ₫105,750,000",
-          "delta": 198,
+          "delta": -11,
           "tax": "已含 10% 增值税",
           "risk": "medium"
         },
@@ -12863,16 +13061,16 @@
           "min": 60.27,
           "max": 27036.67,
           "local": "MX$179.00 – MX$80,299.00",
-          "delta": 200,
+          "delta": -10,
           "tax": "已含 16% IVA",
           "risk": "low"
         },
         {
           "code": "US",
           "name": "美国",
-          "min": 20.07,
-          "max": 4698.23,
-          "local": "$2.99 – $699.99",
+          "min": 67.05,
+          "max": 30928.25,
+          "local": "$9.99 – $4,608.00",
           "delta": 0,
           "tax": "各州销售税 0–10% 不同",
           "risk": "low"
@@ -12883,7 +13081,7 @@
           "min": 60.1,
           "max": 25776.7,
           "local": "$13.99 – $5,999.99",
-          "delta": 199,
+          "delta": -10,
           "tax": "已含 10% GST",
           "risk": "low"
         },
@@ -12893,7 +13091,7 @@
           "min": 63.01,
           "max": 28201.46,
           "local": "₦13,000.00 – ₦5,818,000.00",
-          "delta": 214,
+          "delta": -6,
           "tax": "已含 7.5% 增值税",
           "risk": "medium"
         },
@@ -12903,7 +13101,7 @@
           "min": 60.61,
           "max": 27462.31,
           "local": "Rs 2,500.00 – Rs 1,132,700.00",
-          "delta": 202,
+          "delta": -10,
           "tax": "数字服务销售税按省 15–16% 不同",
           "risk": "medium"
         },
@@ -12913,7 +13111,7 @@
           "min": 58.16,
           "max": 30030.44,
           "local": "₱555.00 – ₱286,550.00",
-          "delta": 190,
+          "delta": -13,
           "tax": "已含 12% 增值税",
           "risk": "medium"
         },
@@ -12923,7 +13121,7 @@
           "min": 50.32,
           "max": 31100.07,
           "local": "TRY 384.99 – TRY 237,949.99",
-          "delta": 151,
+          "delta": -25,
           "tax": "已含 20% 增值税",
           "risk": "medium"
         },
@@ -12933,7 +13131,7 @@
           "min": 53.54,
           "max": 24513.63,
           "local": "COP 28,000 – COP 12,820,000",
-          "delta": 167,
+          "delta": -20,
           "tax": "已含 19% IVA",
           "risk": "medium"
         },
@@ -12943,7 +13141,7 @@
           "min": 61.7,
           "max": 27535.83,
           "local": "¥1,490 – ¥665,000",
-          "delta": 207,
+          "delta": -8,
           "tax": "已含 10% 消费税",
           "risk": "low"
         },
@@ -12953,7 +13151,7 @@
           "min": 62.79,
           "max": 28810.83,
           "local": "R 164,99 – R 75 699,99",
-          "delta": 213,
+          "delta": -6,
           "tax": "已含 15% 增值税",
           "risk": "low"
         },
@@ -12963,7 +13161,7 @@
           "min": 66.32,
           "max": 29364.88,
           "local": "40,99 PLN – 18.149,99 PLN",
-          "delta": 230,
+          "delta": -1,
           "tax": "已含 23% 增值税",
           "risk": "low"
         },
@@ -12973,7 +13171,7 @@
           "min": 68.16,
           "max": 30164.54,
           "local": "€9.49 – €4,199.99",
-          "delta": 240,
+          "delta": 2,
           "tax": "已含 20% 增值税",
           "risk": "low"
         },
@@ -12983,7 +13181,7 @@
           "min": 68.16,
           "max": 29087.23,
           "local": "€9.49 – €4,049.99",
-          "delta": 240,
+          "delta": 2,
           "tax": "已含 20% 增值税",
           "risk": "low"
         },
@@ -12993,7 +13191,7 @@
           "min": 64.57,
           "max": 28728.13,
           "local": "€8.99 – €3,999.99",
-          "delta": 222,
+          "delta": -4,
           "tax": "已含 19% 增值税",
           "risk": "low"
         },
@@ -13003,7 +13201,7 @@
           "min": 72.37,
           "max": 30489.93,
           "local": "75,00 kr. – 31.599,00 kr.",
-          "delta": 261,
+          "delta": 8,
           "tax": "已含 25% 增值税",
           "risk": "low"
         },
@@ -13013,7 +13211,7 @@
           "min": 72.12,
           "max": 8231.6,
           "local": "₹990.00 – ₹1,13,000.00",
-          "delta": 259,
+          "delta": 8,
           "tax": "已含 18% GST",
           "risk": "medium"
         },
@@ -13023,7 +13221,7 @@
           "min": 68.53,
           "max": 29592.56,
           "local": "£7.99 – £3,449.99",
-          "delta": 241,
+          "delta": 2,
           "tax": "已含 20% 增值税",
           "risk": "low"
         },
@@ -13033,12 +13231,21 @@
           "min": 70.37,
           "max": 30892.73,
           "local": "3 590 HUF – 1 575 999 HUF",
-          "delta": 251,
+          "delta": 5,
           "tax": "已含 27% VAT",
           "risk": "low"
         }
       ],
       "changes": [
+        {
+          "code": "US",
+          "name": "美国",
+          "date": "2026-12-17",
+          "plan": "最低价",
+          "from": "$2.99",
+          "to": "$9.99",
+          "pct": 234.1
+        },
         {
           "code": "US",
           "name": "美国",
@@ -15022,10 +15229,10 @@
         {
           "code": "DK",
           "name": "丹麦",
-          "min": 39.56,
-          "max": 15244.48,
-          "local": "41,00 kr. – 15.799,00 kr.",
-          "delta": -71,
+          "min": 153.42,
+          "max": 1735.86,
+          "local": "159,00 kr. – 1.799,00 kr.",
+          "delta": 14,
           "tax": "已含 25% 增值税",
           "risk": "low"
         },
@@ -15061,6 +15268,15 @@
         }
       ],
       "changes": [
+        {
+          "code": "DK",
+          "name": "丹麦",
+          "date": "2026-12-17",
+          "plan": "最低价",
+          "from": "41,00 kr.",
+          "to": "159,00 kr.",
+          "pct": 287.8
+        },
         {
           "code": "DK",
           "name": "丹麦",
@@ -15471,8 +15687,8 @@
           "code": "BR",
           "name": "巴西",
           "min": 60.3,
-          "max": 330.56,
-          "local": "R$51.99 – R$284.99",
+          "max": 1404.63,
+          "local": "R$51.99 – R$1,210.99",
           "delta": -10,
           "tax": "各州税率不同；无全国统一增值税",
           "risk": "low"
@@ -15481,8 +15697,8 @@
           "code": "ID",
           "name": "印度尼西亚",
           "min": 65.16,
-          "max": 323.96,
-          "local": "Rp 179.000 – Rp 890.000",
+          "max": 1597.96,
+          "local": "Rp 179.000 – Rp 4.390.000",
           "delta": -3,
           "tax": "已含 11% 增值税",
           "risk": "medium"
@@ -15491,8 +15707,8 @@
           "code": "LK",
           "name": "斯里兰卡",
           "min": 66.97,
-          "max": 337.38,
-          "local": "LKR 3,325.00 – LKR 16,750.00",
+          "max": 1586.18,
+          "local": "LKR 3,325.00 – LKR 78,750.00",
           "delta": 0,
           "tax": "已含 18% 增值税",
           "risk": "medium"
@@ -15501,8 +15717,8 @@
           "code": "CA",
           "name": "加拿大",
           "min": 60.29,
-          "max": 329.5,
-          "local": "$12.99 – $70.99",
+          "max": 1578.05,
+          "local": "$12.99 – $339.99",
           "delta": -10,
           "tax": "各省 5–15% GST/HST 不同",
           "risk": "low"
@@ -15511,8 +15727,8 @@
           "code": "BO",
           "name": "玻利维亚",
           "min": 67.74,
-          "max": 344.39,
-          "local": "BOB 119.99 – BOB 609.99",
+          "max": 1575.2,
+          "local": "BOB 119.99 – BOB 2,789.99",
           "delta": 1,
           "tax": "已含 13% IVA",
           "risk": "medium"
@@ -15521,8 +15737,8 @@
           "code": "EG",
           "name": "埃及",
           "min": 74.3,
-          "max": 396.25,
-          "local": "EGP 599.99 – EGP 3,199.99",
+          "max": 1807.89,
+          "local": "EGP 599.99 – EGP 14,599.99",
           "delta": 11,
           "tax": "已含 14% 增值税",
           "risk": "medium"
@@ -15531,8 +15747,8 @@
           "code": "VN",
           "name": "越南",
           "min": 66.31,
-          "max": 334.1,
-          "local": "₫258,000 – ₫1,300,000",
+          "max": 1580.55,
+          "local": "₫258,000 – ₫6,150,000",
           "delta": -1,
           "tax": "已含 10% 增值税",
           "risk": "medium"
@@ -15541,8 +15757,8 @@
           "code": "MX",
           "name": "墨西哥",
           "min": 67.0,
-          "max": 386.87,
-          "local": "MX$199.00 – MX$1,149.00",
+          "max": 1834.68,
+          "local": "MX$199.00 – MX$5,449.00",
           "delta": 0,
           "tax": "已含 16% IVA",
           "risk": "low"
@@ -15551,8 +15767,8 @@
           "code": "US",
           "name": "美国",
           "min": 67.05,
-          "max": 335.59,
-          "local": "$9.99 – $50.00",
+          "max": 1583.93,
+          "local": "$9.99 – $235.99",
           "delta": 0,
           "tax": "各州销售税 0–10% 不同",
           "risk": "low"
@@ -15561,8 +15777,8 @@
           "code": "AU",
           "name": "澳大利亚",
           "min": 64.4,
-          "max": 360.83,
-          "local": "$14.99 – $83.99",
+          "max": 1718.41,
+          "local": "$14.99 – $399.99",
           "delta": -4,
           "tax": "已含 10% GST",
           "risk": "low"
@@ -15570,10 +15786,10 @@
         {
           "code": "NG",
           "name": "尼日利亚",
-          "min": 123.61,
-          "max": 1492.96,
-          "local": "₦25,500.00 – ₦308,000.00",
-          "delta": 84,
+          "min": 70.29,
+          "max": 1715.94,
+          "local": "₦14,500.00 – ₦354,000.00",
+          "delta": 5,
           "tax": "已含 7.5% 增值税",
           "risk": "medium"
         },
@@ -15581,8 +15797,8 @@
           "code": "PK",
           "name": "巴基斯坦",
           "min": 66.67,
-          "max": 334.58,
-          "local": "Rs 2,750.00 – Rs 13,800.00",
+          "max": 1585.62,
+          "local": "Rs 2,750.00 – Rs 65,400.00",
           "delta": -1,
           "tax": "数字服务销售税按省 15–16% 不同",
           "risk": "medium"
@@ -15591,8 +15807,8 @@
           "code": "PH",
           "name": "菲律宾",
           "min": 62.78,
-          "max": 377.28,
-          "local": "₱599.00 – ₱3,600.00",
+          "max": 1776.36,
+          "local": "₱599.00 – ₱16,950.00",
           "delta": -6,
           "tax": "已含 12% 增值税",
           "risk": "medium"
@@ -15601,8 +15817,8 @@
           "code": "TR",
           "name": "土耳其",
           "min": 78.42,
-          "max": 399.94,
-          "local": "TRY 599.99 – TRY 3,059.99",
+          "max": 1899.07,
+          "local": "TRY 599.99 – TRY 14,529.99",
           "delta": 17,
           "tax": "已含 20% 增值税",
           "risk": "medium"
@@ -15611,8 +15827,8 @@
           "code": "CO",
           "name": "哥伦比亚",
           "min": 60.23,
-          "max": 336.54,
-          "local": "COP 31,500 – COP 176,000",
+          "max": 1567.95,
+          "local": "COP 31,500 – COP 820,000",
           "delta": -10,
           "tax": "已含 19% IVA",
           "risk": "medium"
@@ -15621,8 +15837,8 @@
           "code": "JP",
           "name": "日本",
           "min": 62.11,
-          "max": 368.52,
-          "local": "¥1,500 – ¥8,900",
+          "max": 1743.25,
+          "local": "¥1,500 – ¥42,100",
           "delta": -7,
           "tax": "已含 10% 消费税",
           "risk": "low"
@@ -15631,8 +15847,8 @@
           "code": "ZA",
           "name": "南非",
           "min": 72.31,
-          "max": 380.59,
-          "local": "R 189,99 – R 999,99",
+          "max": 1826.84,
+          "local": "R 189,99 – R 4 799,99",
           "delta": 8,
           "tax": "已含 15% 增值税",
           "risk": "low"
@@ -15641,8 +15857,8 @@
           "code": "PL",
           "name": "波兰",
           "min": 77.64,
-          "max": 412.55,
-          "local": "47,99 PLN – 254,99 PLN",
+          "max": 1941.46,
+          "local": "47,99 PLN – 1.199,99 PLN",
           "delta": 16,
           "tax": "已含 23% 增值税",
           "risk": "low"
@@ -15651,8 +15867,8 @@
           "code": "BG",
           "name": "保加利亚",
           "min": 71.75,
-          "max": 394.94,
-          "local": "€9.99 – €54.99",
+          "max": 1694.89,
+          "local": "€9.99 – €235.99",
           "delta": 7,
           "tax": "已含 20% 增值税",
           "risk": "low"
@@ -15661,8 +15877,8 @@
           "code": "FR",
           "name": "法国",
           "min": 71.75,
-          "max": 394.94,
-          "local": "€9.99 – €54.99",
+          "max": 1694.89,
+          "local": "€9.99 – €235.99",
           "delta": 7,
           "tax": "已含 20% 增值税",
           "risk": "low"
@@ -15671,8 +15887,8 @@
           "code": "DE",
           "name": "德国",
           "min": 71.75,
-          "max": 394.94,
-          "local": "€9.99 – €54.99",
+          "max": 1694.89,
+          "local": "€9.99 – €235.99",
           "delta": 7,
           "tax": "已含 19% 增值税",
           "risk": "low"
@@ -15681,8 +15897,8 @@
           "code": "DK",
           "name": "丹麦",
           "min": 82.02,
-          "max": 419.73,
-          "local": "85,00 kr. – 435,00 kr.",
+          "max": 1977.08,
+          "local": "85,00 kr. – 2.049,00 kr.",
           "delta": 22,
           "tax": "已含 25% 增值税",
           "risk": "low"
@@ -15691,8 +15907,8 @@
           "code": "IN",
           "name": "印度",
           "min": 72.77,
-          "max": 407.94,
-          "local": "₹999.00 – ₹5,600.00",
+          "max": 1872.14,
+          "local": "₹999.00 – ₹25,700.00",
           "delta": 9,
           "tax": "已含 18% GST",
           "risk": "medium"
@@ -15701,8 +15917,8 @@
           "code": "GB",
           "name": "英国",
           "min": 77.11,
-          "max": 398.77,
-          "local": "£8.99 – £46.49",
+          "max": 1784.05,
+          "local": "£8.99 – £207.99",
           "delta": 15,
           "tax": "已含 20% 增值税",
           "risk": "low"
@@ -15711,14 +15927,23 @@
           "code": "HU",
           "name": "匈牙利",
           "min": 82.13,
-          "max": 421.42,
-          "local": "4 190 HUF – 21 499 HUF",
+          "max": 2018.99,
+          "local": "4 190 HUF – 102 999 HUF",
           "delta": 22,
           "tax": "已含 27% VAT",
           "risk": "low"
         }
       ],
       "changes": [
+        {
+          "code": "NG",
+          "name": "尼日利亚",
+          "date": "2026-12-17",
+          "plan": "最低价",
+          "from": "₦25,500.00",
+          "to": "₦14,500.00",
+          "pct": -43.1
+        },
         {
           "code": "BR",
           "name": "巴西",
@@ -16410,10 +16635,10 @@
         {
           "code": "EG",
           "name": "埃及",
-          "min": 11.02,
-          "max": 526.27,
-          "local": "EGP 88.99 – EGP 4,249.99",
-          "delta": -86,
+          "min": 90.39,
+          "max": 3448.62,
+          "local": "EGP 729.99 – EGP 27,849.99",
+          "delta": 12,
           "tax": "已含 14% 增值税",
           "risk": "medium"
         },
@@ -16609,6 +16834,15 @@
         }
       ],
       "changes": [
+        {
+          "code": "EG",
+          "name": "埃及",
+          "date": "2026-12-17",
+          "plan": "最低价",
+          "from": "EGP 88.99",
+          "to": "EGP 729.99",
+          "pct": 720.3
+        },
         {
           "code": "EG",
           "name": "埃及",
